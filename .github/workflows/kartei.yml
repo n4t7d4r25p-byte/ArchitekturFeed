@@ -1,0 +1,61 @@
+name: Kartei aktualisieren
+
+on:
+  schedule:
+    - cron: "40 1,7,13,19 * * *"   # viermal täglich
+  workflow_dispatch:                # Knopf "Run workflow"
+    inputs:
+      pro_buero:
+        description: "Neue Projektseiten pro Büro und Durchlauf"
+        default: "120"
+      neu_taggen:
+        description: "Nur Tags neu berechnen (nichts neu laden)"
+        type: boolean
+        default: false
+  push:
+    paths: ["kartei.py", "korrekturen.txt"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Seite mit aktueller Vorlage bauen
+        run: python build.py --nur-seite
+
+      - name: Projekte einlesen und taggen
+        run: python kartei.py --pro-buero "${{ inputs.pro_buero || '120' }}" ${{ inputs.neu_taggen && '--neu-taggen' || '' }}
+
+      - name: Gedächtnis speichern
+        run: |
+          git config user.name "feed-bot"
+          git config user.email "feed-bot@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "Kartei aktualisiert"
+          git pull --rebase -X theirs || true
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4
