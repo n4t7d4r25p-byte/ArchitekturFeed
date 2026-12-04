@@ -1,10 +1,10 @@
-Kartei-Bericht 2026-12-04T08:59:57+00:00
-1773 Projekte in 37 Büros
+Kartei-Bericht 2026-12-04T09:18:46+00:00
+2217 Projekte in 37 Büros
 
 Büro                               gefunden geladen offen  Bild  Jahr   Ort Bauh.  Typ.  Fehler
-Hild und K                              305     119   185   98%   14%   25%    0%   66%  
+Hild und K                              305     236    65   97%   14%   31%    0%   59%  
 Baumschlager Eberle                      88       1     0  100%    0%    0%    0%  100%  
-EMI Architekt*innen                     223     120   103  100%    0%   18%   97%   78%  
+EMI Architekt*innen                     223     223     0  100%    0%   13%   69%   70%  
 Lacol                                    53      52     0  100%    0%    6%   65%   27%  
 Barkow Leibinger                          0       0     0    0%    0%    0%    0%    0%  
 Schmid Schärer                           80      74     0  100%   97%   34%   85%   89%  
@@ -17,12 +17,12 @@ Rustler Schriever                        21      19     0    0%    0%    0%    0
 Brandlhuber+                              0       0     0    0%    0%    0%    0%    0%  /: URLError
 Déchelette Architecture                  21      21     0  100%  100%  100%   95%  100%  
 opus Architekten                          0       0     0    0%    0%    0%    0%    0%  
-Max Dudler                              189     120    69  100%    0%   98%   98%   91%  
-Lacaton & Vassal                        245       0   125    0%    0%    0%    0%    0%  
+Max Dudler                              189     185     0  100%    0%   98%   93%   90%  
+Lacaton & Vassal                        245       0     5    0%    0%    0%    0%    0%  
 Florian Nagler Architekten                8       8     0  100%    0%   12%    0%  100%  
 Lütjens Padmanabhan                      10      10     0  100%    0%   90%   90%   80%  
-Pool Architekten                        487     119   368  100%   10%   63%   71%   92%  
-Buchner Bründler                        121      89    29  100%   66%   81%   58%  100%  
+Pool Architekten                        487     239   248  100%    6%   65%   73%   91%  
+Buchner Bründler                        121      90     0  100%   67%   81%   59%  100%  
 Thomas K. Keller Architekten              0       0     0    0%    0%    0%    0%    0%  
 JDVIV                                     0       0     0    0%    0%    0%    0%    0%  /projects/: HTTPError
 Esch Sintzel                             51       0     0    0%    0%    0%    0%    0%  
@@ -32,9 +32,9 @@ Monadnock                                69      69     0  100%    1%   94%   99
 bergmeisterwolf                           6       6     0  100%    0%   17%    0%    0%  
 Wallimann Reichen                         0       0     0    0%    0%    0%    0%    0%  /projekte/: HTTPError
 SVNM                                     32      32     0  100%   75%   88%   75%  100%  
-Loeliger Strub                          127     120     7  100%   26%   60%    1%   83%  
+Loeliger Strub                          127     124     0  100%   25%   58%    1%   81%  
 SUMMACUMFEMMER                           10      10     0   60%    0%  100%    0%  100%  
-Caruso St John                          148     120    28  100%    0%   92%   89%   93%  
+Caruso St John                          148     148     0   99%    0%   75%   72%   95%  
 Vécsey Schmidt                            6       0     0    0%    0%    0%    0%    0%  
 Veldwerk                                 16      16     0  100%   81%  100%   81%   50%  
 Onsitestudio                             38      38     0  100%    0%  100%   97%   84%  
@@ -51,7 +51,7 @@ Rapin Saiz                                5       5     0  100%    0%   20%    0
 Bovenbouw                                49      49     0  100%   84%   86%   59%   90%  
 Jo Taillieu                              83       0     0    0%    0%    0%    0%    0%  
 Septembre                                 9       3     0   67%    0%    0%    0%  100%  
-OUEST                                   126     120     6   98%    0%  100%   37%   80%  
+OUEST                                   126     126     0   98%    0%  100%   35%   80%  
 RWPA                                     36      36     0  100%    0%    0%    0%   36%  
 Adrian Streich                           43      43     0  100%    0%   42%  100%  100%  
 Atelier NU                                1       0     0    0%    0%    0%    0%    0%  
