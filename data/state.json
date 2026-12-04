@@ -305,9 +305,23 @@
     "https://www.hildundk.de/admin?p=144": "2026-12-03T19:26:12+00:00",
     "https://www.hildundk.de/gastprofessur-akademie-der-bildenden-kunste-hamburg": "2026-12-03T19:26:12+00:00",
     "https://www.hildundk.de/vertretungsprofessur-fachhochschule-munchen": "2026-12-03T19:26:12+00:00",
-    "https://www.hildundk.de/vertretungsprofessur-universitat-kaiserslautern": "2026-12-03T19:26:12+00:00"
+    "https://www.hildundk.de/vertretungsprofessur-universitat-kaiserslautern": "2026-12-03T19:26:12+00:00",
+    "https://www.hildundk.de/uebernachtungschutz-oeffnet-seine-pforten": "2026-12-04T08:47:17+00:00",
+    "https://www.hildundk.de/datenschutzerklaerung": "2026-12-04T08:47:21+00:00"
    },
    "projects": [
+    {
+     "url": "https://www.hildundk.de/datenschutzerklaerung",
+     "title": "Datenschutzerklärung",
+     "img": "https://www.hildundk.de/wp-content/plugins/cookie-law-info/legacy/public/images/logo-cookieyes.svg",
+     "summary": ""
+    },
+    {
+     "url": "https://www.hildundk.de/uebernachtungschutz-oeffnet-seine-pforten",
+     "title": "Heimat auf Zeit",
+     "img": "https://www.hildundk.de/wp-content/uploads/2024/05/AmelieGeiger-25.jpg",
+     "summary": "Am 6. Mai wurde das Hilfsangebot für obdachlose Menschen, bisher behelfsmäßig in der ehemaligen Bayernkaserne untergebracht, am neuen Standort eröffnet."
+    },
     {
      "url": "https://www.hildundk.de/ausstellung-wettbewerbsergebnisse-am-molkenmarkt",
      "title": "Unaufgeregt charaktervoll",
@@ -597,16 +611,6 @@
      "url": "https://www.hildundk.de/der-sockel-buchpraesentation-in-der-architekturgalerie",
      "title": "Den Sockel feiern!",
      "img": null
-    },
-    {
-     "url": "https://www.hildundk.de/iba27-quartier-boeckingerstrasse-flexibles-miteinander",
-     "title": "Gemeinschaftlich und flexibel",
-     "img": null
-    },
-    {
-     "url": "https://www.hildundk.de/farbe-struktur-oberflaeche-werk17",
-     "title": "Lebendige Oberfläche",
-     "img": null
     }
    ],
    "feed_checked": "2026-12-03T19:26:08+00:00",
@@ -614,8 +618,8 @@
    "fp:https://www.hildundk.de/archiv": "d122ea73219df92b4120a1082f3043d69c950a4f",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:09+00:00",
-   "last_ok": "2026-12-04T07:44:09+00:00"
+   "last_run": "2026-12-04T08:47:24+00:00",
+   "last_ok": "2026-12-04T08:47:24+00:00"
   },
   "baumschlager-eberle": {
    "seen": {
@@ -1012,8 +1016,8 @@
    "fp:https://baumschlager-eberle.com/werk/projekte": "06feffd6f5efdc313f437ef2161322c13081be78",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:06+00:00",
-   "last_ok": "2026-12-04T07:44:06+00:00"
+   "last_run": "2026-12-04T08:47:17+00:00",
+   "last_ok": "2026-12-04T08:47:17+00:00"
   },
   "emi-architekt-innen": {
    "seen": {
@@ -1456,8 +1460,8 @@
    "fp:https://www.emi-architekten.ch/projekte": "0663e5bcb4f67787912c66578db9c79a2d5858a4",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:06+00:00",
-   "last_ok": "2026-12-04T07:44:06+00:00"
+   "last_run": "2026-12-04T08:47:17+00:00",
+   "last_ok": "2026-12-04T08:47:17+00:00"
   },
   "lacol": {
    "seen": {
@@ -1653,8 +1657,8 @@
    "fp:https://lacol.coop/projectes": "8c3f14a6ab28c0868fbd3034e2b4fbfe9393dbb8",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:07+00:00",
-   "last_ok": "2026-12-04T07:44:07+00:00"
+   "last_run": "2026-12-04T08:47:17+00:00",
+   "last_ok": "2026-12-04T08:47:17+00:00"
   },
   "barkow-leibinger": {
    "seen": {},
@@ -1664,8 +1668,8 @@
    "fp:https://barkowleibinger.com/en/projects": "5037bc54702c4f6b0fd8aa5fc75e18aecc86a073",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-04T07:44:06+00:00",
-   "last_ok": "2026-12-04T07:44:06+00:00"
+   "last_run": "2026-12-04T08:47:17+00:00",
+   "last_ok": "2026-12-04T08:47:17+00:00"
   },
   "schmid-schaerer": {
    "seen": {
@@ -2058,8 +2062,8 @@
    "fp:https://www.schmidschaerer.ch/arbeiten": "c63142abb7998b819ccf4a120d942eda12b73470",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:08+00:00",
-   "last_ok": "2026-12-04T07:44:08+00:00"
+   "last_run": "2026-12-04T08:47:20+00:00",
+   "last_ok": "2026-12-04T08:47:20+00:00"
   },
   "studio-lauka": {
    "seen": {},
@@ -2069,8 +2073,8 @@
    "fp:https://lauka.co/": "ab2b5d64dd850f915059009eac83a5d6cabe8a31",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-04T07:44:05+00:00",
-   "last_ok": "2026-12-04T07:44:05+00:00"
+   "last_run": "2026-12-04T08:47:16+00:00",
+   "last_ok": "2026-12-04T08:47:16+00:00"
   },
   "von-m": {
    "seen": {
@@ -2483,8 +2487,8 @@
    "fp:https://vonm.de/aktuell": "1f2dd1ef16e8b6331e6dde3724c45eeef85f34f0",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:09+00:00",
-   "last_ok": "2026-12-04T07:44:09+00:00"
+   "last_run": "2026-12-04T08:47:19+00:00",
+   "last_ok": "2026-12-04T08:47:19+00:00"
   },
   "luis-barragan": {
    "seen": {},
@@ -2494,8 +2498,8 @@
    "fp:https://www.barragan-foundation.org/foundation/activities": "e828eea8644ed196e051d67a85884cbf1043c1fd",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-04T07:44:07+00:00",
-   "last_ok": "2026-12-04T07:44:07+00:00"
+   "last_run": "2026-12-04T08:47:17+00:00",
+   "last_ok": "2026-12-04T08:47:17+00:00"
   },
   "ppag": {
    "seen": {
@@ -2553,9 +2557,23 @@
     "https://www.ppag.at/projects/project-5": "2026-12-03T19:26:24+00:00",
     "https://www.ppag.at/projects/eispavillons": "2026-12-03T19:26:24+00:00",
     "https://www.ppag.at/projects/wohnen-am-park": "2026-12-03T19:26:24+00:00",
-    "https://www.ppag.at/projects/volksschule-schattendorf": "2026-12-03T19:26:24+00:00"
+    "https://www.ppag.at/projects/volksschule-schattendorf": "2026-12-03T19:26:24+00:00",
+    "https://www.ppag.at/datenschutzerklaerung": "2026-12-04T08:47:19+00:00",
+    "https://www.ppag.at/de/datenschutzerklaerung": "2026-12-04T08:47:22+00:00"
    },
    "projects": [
+    {
+     "url": "https://www.ppag.at/de/datenschutzerklaerung",
+     "title": "privacy policy",
+     "img": "https://www.ppag.at/wp-content/themes/_tk-master/includes/img/logo.png",
+     "summary": "Datenschutzerklärung Wir legen großen Wert auf den Schutz Ihrer Daten. Um Sie in vollem Umfang über die Verwendung personenbezogener Daten zu informieren, bitten wir Sie die folgenden Datenschutzhinweise zur Kenntnis zu nehmen. Geltungsbereich Diese…"
+    },
+    {
+     "url": "https://www.ppag.at/datenschutzerklaerung",
+     "title": "Datenschutzerklärung",
+     "img": "https://www.ppag.at/wp-content/themes/_tk-master/includes/img/logo.png",
+     "summary": "Datenschutzerklärung Wir legen großen Wert auf den Schutz Ihrer Daten. Um Sie in vollem Umfang über die Verwendung personenbezogener Daten zu informieren, bitten wir Sie die folgenden Datenschutzhinweise zur Kenntnis zu nehmen. Geltungsbereich Diese…"
+    },
     {
      "url": "https://www.ppag.at/minimal-version",
      "title": "PPAG Logo",
@@ -2787,8 +2805,8 @@
    "fp:https://www.ppag.at/newsroll": "ff0687ece90152ed2123a494149cbf5d81bcdab5",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:08+00:00",
-   "last_ok": "2026-12-04T07:44:08+00:00"
+   "last_run": "2026-12-04T08:47:25+00:00",
+   "last_ok": "2026-12-04T08:47:25+00:00"
   },
   "bel-sozietaet-fuer-architektur": {
    "seen": {
@@ -2797,11 +2815,11 @@
    "projects": [],
    "feed_checked": "2026-12-03T19:26:15+00:00",
    "feed_url": "https://bel.cx/feed/",
-   "fp:https://bel.cx/projects": "06278546be6c6c1ae8be8e7f30801b1eb0c6660f",
+   "fp:https://bel.cx/projects": "25f3d97f0b3ff360c0c8ac09c03250d06218f56a",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-04T07:44:14+00:00",
-   "last_ok": "2026-12-04T07:44:14+00:00"
+   "last_run": "2026-12-04T08:47:20+00:00",
+   "last_ok": "2026-12-04T08:47:20+00:00"
   },
   "rustler-schriever": {
    "seen": {
@@ -2824,9 +2842,16 @@
     "https://www.rustlerschriever.com/mai.html": "2026-12-03T19:26:18+00:00",
     "https://www.rustlerschriever.com/bag-alt.html": "2026-12-03T19:26:18+00:00",
     "https://www.rustlerschriever.com/kneipp-alt.html": "2026-12-03T19:26:18+00:00",
-    "https://www.rustlerschriever.com/haus-der-weimarer-republik.html": "2026-12-03T19:26:18+00:00"
+    "https://www.rustlerschriever.com/haus-der-weimarer-republik.html": "2026-12-03T19:26:18+00:00",
+    "https://www.rustlerschriever.com/kontakt.html": "2026-12-04T08:47:18+00:00"
    },
    "projects": [
+    {
+     "url": "https://www.rustlerschriever.com/kontakt.html",
+     "title": "KONTAKT",
+     "img": "https://www.rustlerschriever.com/images/blank.gif?crc=4208392903",
+     "summary": "Webseite des Berliner Architekturbüros RUSTLER SCHRIEVER, Bauen im denkmalgeschützten Bestand · Architektur · Räume · Ausstellungen · Bühnenbild"
+    },
     {
      "url": "https://www.rustlerschriever.com/index.html",
      "title": "12. April 2024 Vom 9. bis 13. April 2024 war Pia Maier Schriever als Mitglied des High-Level Roundtables, Speaker und Moderatorin auf dem NE",
@@ -2933,8 +2958,8 @@
    "fp:https://www.rustlerschriever.com/": "2fb95bffeb4abbc785d3c01044dabb2b27969ad4",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:07+00:00",
-   "last_ok": "2026-12-04T07:44:07+00:00"
+   "last_run": "2026-12-04T08:47:18+00:00",
+   "last_ok": "2026-12-04T08:47:18+00:00"
   },
   "brandlhuber": {
    "seen": {},
@@ -2944,7 +2969,7 @@
    "errors": [
     "/: URLError"
    ],
-   "last_run": "2026-12-04T07:44:07+00:00"
+   "last_run": "2026-12-04T08:47:17+00:00"
   },
   "dechelette-architecture": {
    "seen": {
@@ -3079,11 +3104,11 @@
    ],
    "feed_checked": "2026-12-03T19:26:15+00:00",
    "feed_url": null,
-   "fp:https://www.dechelette-architecture.com/": "0f3bcc48bd908ba43170f293f9b0753fc237f799",
+   "fp:https://www.dechelette-architecture.com/": "337e037b7493959fcbcb7d5fe0d570b085e8df5f",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:08+00:00",
-   "last_ok": "2026-12-04T07:44:08+00:00"
+   "last_run": "2026-12-04T08:47:18+00:00",
+   "last_ok": "2026-12-04T08:47:18+00:00"
   },
   "opus-architekten": {
    "seen": {},
@@ -3093,8 +3118,8 @@
    "fp:http://www.opus-architekten.de/start": "e9b5f36bef7e5685c9e48fca520dc675a0e616c2",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-04T07:44:07+00:00",
-   "last_ok": "2026-12-04T07:44:07+00:00"
+   "last_run": "2026-12-04T08:47:17+00:00",
+   "last_ok": "2026-12-04T08:47:17+00:00"
   },
   "max-dudler": {
    "seen": {
@@ -3202,8 +3227,8 @@
    "fp:https://www.maxdudler.de/en/projects": "9197ad375e9c32bed37d9854f7547f3996085499",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:08+00:00",
-   "last_ok": "2026-12-04T07:44:08+00:00"
+   "last_run": "2026-12-04T08:47:18+00:00",
+   "last_ok": "2026-12-04T08:47:18+00:00"
   },
   "lacaton-vassal": {
    "seen": {
@@ -3449,9 +3474,23 @@
     "https://www.lacatonvassal.com/index.php?fks=7": "2026-12-03T19:26:24+00:00",
     "https://www.lacatonvassal.com/index.php?fks=9": "2026-12-03T19:26:24+00:00",
     "https://www.lacatonvassal.com/index.php?fks=10": "2026-12-03T19:26:24+00:00",
-    "https://www.lacatonvassal.com/index.php?fks=12": "2026-12-03T19:26:24+00:00"
+    "https://www.lacatonvassal.com/index.php?fks=12": "2026-12-03T19:26:24+00:00",
+    "https://www.lacatonvassal.com/office.php": "2026-12-04T08:47:19+00:00",
+    "http://www.lacatonvassal.com/disclaimer.php": "2026-12-04T08:47:20+00:00"
    },
    "projects": [
+    {
+     "url": "http://www.lacatonvassal.com/disclaimer.php",
+     "title": "disclaimer",
+     "img": "https://www.lacatonvassal.com/img/invis.gif",
+     "summary": "lacaton & vassal"
+    },
+    {
+     "url": "https://www.lacatonvassal.com/office.php",
+     "title": "agence / office",
+     "img": "https://www.lacatonvassal.com/img/invis.gif",
+     "summary": "lacaton & vassal"
+    },
     {
      "url": "https://www.lacatonvassal.com/index.php",
      "title": "projets / projects",
@@ -3741,16 +3780,6 @@
      "url": "https://www.lacatonvassal.com/index.php?idp=101",
      "title": "Maison des Métiers d'Art, Porte d'Aubervilliers",
      "img": "https://www.lacatonvassal.com/data/images/icon/20161121-104111-z578.jpg"
-    },
-    {
-     "url": "https://www.lacatonvassal.com/index.php?idp=53",
-     "title": "Maison des sciences de l\\'homme et plateforme technologique, Saint-Denis",
-     "img": "https://www.lacatonvassal.com/data/images/icon/20080414-205643-z849.jpg"
-    },
-    {
-     "url": "https://www.lacatonvassal.com/index.php?idp=15",
-     "title": "Maison Floquet, Bordeaux",
-     "img": "https://www.lacatonvassal.com/data/images/icon/20080419-193432-z332.jpg"
     }
    ],
    "feed_checked": "2026-12-03T19:26:17+00:00",
@@ -3758,8 +3787,8 @@
    "fp:https://www.lacatonvassal.com/": "59fed8439057e7f10570b697e0c03cf7bc6f9fb1",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:08+00:00",
-   "last_ok": "2026-12-04T07:44:08+00:00"
+   "last_run": "2026-12-04T08:47:21+00:00",
+   "last_ok": "2026-12-04T08:47:21+00:00"
   },
   "florian-nagler-architekten": {
    "seen": {
@@ -3825,15 +3854,15 @@
    "fp:https://www.nagler-architekten.de/": "989fb02a6c5594450d3f36fbffeb309a037968ec",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:10+00:00",
-   "last_ok": "2026-12-04T07:44:10+00:00"
+   "last_run": "2026-12-04T08:47:21+00:00",
+   "last_ok": "2026-12-04T08:47:21+00:00"
   },
   "moehring": {
    "seen": {},
    "projects": [],
    "errors": [],
-   "last_run": "2026-12-04T07:44:08+00:00",
-   "last_ok": "2026-12-04T07:44:08+00:00"
+   "last_run": "2026-12-04T08:47:18+00:00",
+   "last_ok": "2026-12-04T08:47:18+00:00"
   },
   "luetjens-padmanabhan": {
    "seen": {
@@ -3989,8 +4018,8 @@
    "fp:https://www.luetjens-padmanabhan.ch/": "a657227b9fb63ed536d49770a8238c096ec5e1ce",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:09+00:00",
-   "last_ok": "2026-12-04T07:44:09+00:00"
+   "last_run": "2026-12-04T08:47:19+00:00",
+   "last_ok": "2026-12-04T08:47:19+00:00"
   },
   "pool-architekten": {
    "seen": {
@@ -4378,9 +4407,51 @@
     "https://www.poolarch.ch/projekte/europan-5": "2026-12-03T19:26:23+00:00",
     "https://www.poolarch.ch/projekte/genossenschaftliche-wohnueberbauung-gisa-oerlikon": "2026-12-03T19:26:23+00:00",
     "https://www.poolarch.ch/projekte/voelkerkundemuseum-genf": "2026-12-03T19:26:23+00:00",
-    "https://www.poolarch.ch/projekte/wohnueberbauung-kirchdorf": "2026-12-03T19:26:23+00:00"
+    "https://www.poolarch.ch/projekte/wohnueberbauung-kirchdorf": "2026-12-03T19:26:23+00:00",
+    "https://www.poolarch.ch/projekte/ueberbauung-langaeri": "2026-12-04T08:47:20+00:00",
+    "https://www.poolarch.ch/projekte/buerogebaeude-austrasse": "2026-12-04T08:47:21+00:00",
+    "https://www.poolarch.ch/projekte/buerogebaeude-alfred-escher-strasse": "2026-12-04T08:47:22+00:00",
+    "https://www.poolarch.ch/projekte/buero-und-wohnhaus-laur-park": "2026-12-04T08:47:23+00:00",
+    "https://www.poolarch.ch/projekte/buerogebaeude-nordhaus": "2026-12-04T08:47:24+00:00",
+    "https://www.poolarch.ch/projekte/ueberbauung-aarepark": "2026-12-04T08:47:25+00:00"
    },
    "projects": [
+    {
+     "url": "https://www.poolarch.ch/projekte/ueberbauung-aarepark",
+     "title": "0024 Überbauung Aarepark",
+     "img": "https://poolarch.fra1.cdn.digitaloceanspaces.com/imager/assetscommon/project/40435/40436/0024_MOD_091012_001_Wohnungsmodell_sw_web_f6023ed641ab3a1db5d298800e190ed4.jpg",
+     "summary": "WohnüberbauungProjektwettbewerb, 1999Aarepark 5000 Aarau"
+    },
+    {
+     "url": "https://www.poolarch.ch/projekte/buerogebaeude-nordhaus",
+     "title": "0071 Bürogebäude Nordhaus",
+     "img": "https://poolarch.fra1.cdn.digitaloceanspaces.com/imager/assetscommon/project/41418/41419/0071_VIS_010305_001_Ansicht1_web_f6023ed641ab3a1db5d298800e190ed4.jpg",
+     "summary": "GeschäftshausProjektwettbewerb 20015400 Baden"
+    },
+    {
+     "url": "https://www.poolarch.ch/projekte/buero-und-wohnhaus-laur-park",
+     "title": "0229.1 Büro- und Wohnhaus Laur-Park",
+     "img": "https://poolarch.fra1.cdn.digitaloceanspaces.com/imager/assetscommon/project/11305/11323/0229_FOT_230209_370_Georg_Aerni_web_f6023ed641ab3a1db5d298800e190ed4.jpg",
+     "summary": "Bürogebäude mit WohngeschossStudienauftrag 2009, 1.Preis Ausführung 2010-2012 Laur-Park 5200 Brugg"
+    },
+    {
+     "url": "https://www.poolarch.ch/projekte/buerogebaeude-alfred-escher-strasse",
+     "title": "0292 Bürogebäude Alfred-Escher-Strasse",
+     "img": "https://poolarch.fra1.cdn.digitaloceanspaces.com/imager/assetscommon/project/18836/18840/0292_FOT_160601_311_Arazebra_web_f6023ed641ab3a1db5d298800e190ed4.jpg",
+     "summary": "Gesamtsanierung Gebäudehülle und Haustechnik Studienauftrag 2012, 1. Preis Ausführung 2013-2015Alfred Escher-Strasse 50-60 8002 Zürich"
+    },
+    {
+     "url": "https://www.poolarch.ch/projekte/buerogebaeude-austrasse",
+     "title": "0333 Bürogebäude Austrasse",
+     "img": "https://poolarch.fra1.cdn.digitaloceanspaces.com/imager/assetscommon/project/3013/3020/0333_PWB_141120_001_Aussenbild_web_f6023ed641ab3a1db5d298800e190ed4.jpg",
+     "summary": "Gesamterneuerung BürogebäudeStudie 2014 / 2015, 1. PreisAustrasse 44 + 46 8045 Zürich"
+    },
+    {
+     "url": "https://www.poolarch.ch/projekte/ueberbauung-langaeri",
+     "title": "0367 Überbauung Langäri",
+     "img": "https://poolarch.fra1.cdn.digitaloceanspaces.com/imager/assetscommon/project/39392/39396/0367_SKZ_180507_001_Eingang_web_f6023ed641ab3a1db5d298800e190ed4.jpg",
+     "summary": "Wohnüberbauung Skizzenkonkurrenzverfahren 2018Langäristrasse 6/8/10/12 8117 Fällanden"
+    },
     {
      "url": "https://www.poolarch.ch/news/fachkonferenz-denkmalpflege-in-der-praxis",
      "title": "News 25.11.2026 Fachkonferenz «Denkmalpflege in der Praxis»",
@@ -4650,36 +4721,6 @@
      "url": "https://www.poolarch.ch/projekte/verwaltungsneubau-kreuzboden",
      "title": "0494 Verwaltungsneubau Kreuzboden",
      "img": null
-    },
-    {
-     "url": "https://www.poolarch.ch/projekte/hirzel-schwarzenbach",
-     "title": "0493 Hirzel Schwarzenbach",
-     "img": null
-    },
-    {
-     "url": "https://www.poolarch.ch/projekte/steinlig-bassersdorf",
-     "title": "0491 Steinlig Bassersdorf",
-     "img": null
-    },
-    {
-     "url": "https://www.poolarch.ch/projekte/testplanung-herblingertal",
-     "title": "0490 Testplanung Herblingertal",
-     "img": null
-    },
-    {
-     "url": "https://www.poolarch.ch/projekte/oberstufenzentrum-telli",
-     "title": "0489 Oberstufenzentrum Telli",
-     "img": null
-    },
-    {
-     "url": "https://www.poolarch.ch/projekte/bahnhof-biel",
-     "title": "0486 Bahnhof Biel/Bienne",
-     "img": null
-    },
-    {
-     "url": "https://www.poolarch.ch/projekte/campo",
-     "title": "0484 campo",
-     "img": null
     }
    ],
    "feed_checked": "2026-12-03T19:26:19+00:00",
@@ -4687,8 +4728,8 @@
    "fp:https://www.poolarch.ch/": "646fe0f0eaf9cc0c2856d5b1127ea63c02dee549",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:09+00:00",
-   "last_ok": "2026-12-04T07:44:09+00:00"
+   "last_run": "2026-12-04T08:47:26+00:00",
+   "last_ok": "2026-12-04T08:47:26+00:00"
   },
   "buchner-bruendler": {
    "seen": {
@@ -4807,9 +4848,44 @@
     "https://bbarc.ch/wohnbebauung-peninsula": "2026-12-03T19:26:30+00:00",
     "https://bbarc.ch/wohnhaus-amthausquai": "2026-12-03T19:26:30+00:00",
     "https://bbarc.ch/wohnüberbauung-tièchestrasse": "2026-12-03T19:26:30+00:00",
-    "https://bbarc.ch/wohnhaus-greifensee": "2026-12-03T19:26:30+00:00"
+    "https://bbarc.ch/wohnhaus-greifensee": "2026-12-03T19:26:30+00:00",
+    "https://bbarc.ch/kontakt-impressum": "2026-12-04T08:47:24+00:00",
+    "https://bbarc.ch/baustellenbesuch-wdr-köln": "2026-12-04T08:47:27+00:00",
+    "https://bbarc.ch/carte-blanche-in-zürich-raumbuch": "2026-12-04T08:47:27+00:00",
+    "https://bbarc.ch/baustellenbesuch-eisenbahnweg-basel": "2026-12-04T08:47:27+00:00",
+    "https://bbarc.ch/büroreise-belgien": "2026-12-04T08:47:29+00:00"
    },
    "projects": [
+    {
+     "url": "https://bbarc.ch/büroreise-belgien",
+     "title": "00 Highlight Buero Web Crop",
+     "img": "https://bbarc.ch/imager/bbarcimages/2881/00_highlight_buero_web_crop_0eb58ba2718c9061cf069b04647eca00.jpg",
+     "summary": ""
+    },
+    {
+     "url": "https://bbarc.ch/baustellenbesuch-eisenbahnweg-basel",
+     "title": "Baustellenbesuch, Eisenbahnweg Basel",
+     "img": "https://bbarc.ch/imager/bbarcimages/3670/00_highlight_199_EBW_Bornand_01_web_08ead82dd3419cbba801844af25e66d6.jpg",
+     "summary": "Buchner Bründler Architekten BSA SIA sind ein Architekturbüro mit Sitz in Basel."
+    },
+    {
+     "url": "https://bbarc.ch/carte-blanche-in-zürich-raumbuch",
+     "title": "00 highlight Ausstellung AFZ Ludovic 01 web f6cd602835d9e2685a1531675dea5b96",
+     "img": "https://bbarc.ch/imager/bbarcimages/20201/00_highlight_Ausstellung_AFZ_Ludovic_01_web_f6cd602835d9e2685a1531675dea5b96_0eb58ba2718c9061cf069b04647eca00.jpg",
+     "summary": ""
+    },
+    {
+     "url": "https://bbarc.ch/baustellenbesuch-wdr-köln",
+     "title": "226 Highlight WDR Baustelle 01",
+     "img": "https://bbarc.ch/imager/bbarcimages/23464/226_Highlight_WDR-Baustelle_01_08ead82dd3419cbba801844af25e66d6.jpg",
+     "summary": ""
+    },
+    {
+     "url": "https://bbarc.ch/kontakt-impressum",
+     "title": "KONTAKT/IMPRESSUM",
+     "img": "https://bbarc.ch/images/entriesImages/00_Buero_Portrait_Mark_Niedermann_12682_web.jpg",
+     "summary": "Buchner Bründler Architekten BSA SIA sind ein Architekturbüro mit Sitz in Basel."
+    },
     {
      "url": "https://bbarc.ch/en",
      "title": "EN",
@@ -5084,31 +5160,6 @@
      "url": "https://bbarc.ch/volta-zentrum?cat=Bau",
      "title": "060 01 Volta Zentrum Ruedi Walti 43 Web Volta Zentrum",
      "img": "https://bbarc.ch/imager/bbarcimages/SelectedImages/2435/060_01_Volta-Zentrum_Ruedi_Walti_43_web_5907f0794e6c33479b1befcc85c45508.jpg"
-    },
-    {
-     "url": "https://bbarc.ch/wohnhaus-binningen?cat=Bau",
-     "title": "064 01 Binningen Marc Wehrli 0008B Web Wohnhaus Binningen",
-     "img": "https://bbarc.ch/imager/bbarcimages/SelectedImages/2415/064_01_Binningen-Marc-Wehrli-0008b_web_5907f0794e6c33479b1befcc85c45508.jpg"
-    },
-    {
-     "url": "https://bbarc.ch/gemeindezentrum-seltisberg?cat=Bau",
-     "title": "038 01 Seltisberg Ruedi Walti 02 Bearb Web Gemeindezentrum Seltisberg",
-     "img": "https://bbarc.ch/imager/bbarcimages/SelectedImages/2418/038_01_Seltisberg_Ruedi_Walti_02_bearb_web_5907f0794e6c33479b1befcc85c45508.jpg"
-    },
-    {
-     "url": "https://bbarc.ch/managerpavillon-jinhua?cat=Bau",
-     "title": "040 01 Jinhua 11 Web Managerpavillon Jinhua",
-     "img": "https://bbarc.ch/imager/bbarcimages/SelectedImages/2417/040_01_jinhua_11_web_5907f0794e6c33479b1befcc85c45508.jpg"
-    },
-    {
-     "url": "https://bbarc.ch/wohnbebauung-sevogelstrasse?cat=Bau",
-     "title": "051 01 Sevogel Ruedi Walti01 Ausschnitt Web Wohnbebauung Sevogelstrasse",
-     "img": "https://bbarc.ch/imager/bbarcimages/SelectedImages/2416/051_01_sevogel-ruedi-walti01_Ausschnitt_web_5907f0794e6c33479b1befcc85c45508.jpg"
-    },
-    {
-     "url": "https://bbarc.ch/wohnhaus-aesch?cat=Bau",
-     "title": "034 01 Aesch Marc Wehrli 11 Web Wohnhaus Aesch",
-     "img": "https://bbarc.ch/imager/bbarcimages/SelectedImages/2419/034_01_Aesch_Marc_Wehrli_11_web_5907f0794e6c33479b1befcc85c45508.jpg"
     }
    ],
    "feed_checked": "2026-12-03T19:26:22+00:00",
@@ -5116,8 +5167,8 @@
    "fp:https://bbarc.ch/": "d7a1163fd3a7246532b6d60a72efe99e4a3a9659",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:11+00:00",
-   "last_ok": "2026-12-04T07:44:11+00:00"
+   "last_run": "2026-12-04T08:47:29+00:00",
+   "last_ok": "2026-12-04T08:47:29+00:00"
   },
   "thomas-k-keller-architekten": {
    "seen": {},
@@ -5127,8 +5178,8 @@
    "fp:https://www.thomas-k-keller.com/": "71664941aa0347719c9db331c624d8e5cdc0940d",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-04T07:44:09+00:00",
-   "last_ok": "2026-12-04T07:44:09+00:00"
+   "last_run": "2026-12-04T08:47:21+00:00",
+   "last_ok": "2026-12-04T08:47:21+00:00"
   },
   "jdviv": {
    "seen": {
@@ -5144,7 +5195,7 @@
    "errors": [
     "/projects/: HTTPError"
    ],
-   "last_run": "2026-12-04T07:44:10+00:00"
+   "last_run": "2026-12-04T08:47:22+00:00"
   },
   "john-hejduk": {
    "seen": {},
@@ -5152,8 +5203,8 @@
    "feed_checked": "2026-12-03T19:26:24+00:00",
    "feed_url": null,
    "errors": [],
-   "last_run": "2026-12-04T07:44:09+00:00",
-   "last_ok": "2026-12-04T07:44:09+00:00"
+   "last_run": "2026-12-04T08:47:21+00:00",
+   "last_ok": "2026-12-04T08:47:21+00:00"
   },
   "esch-sintzel": {
    "seen": {
@@ -5470,11 +5521,9 @@
    "feed_url": null,
    "fp:https://www.eschsintzel.ch/de/auswahl": "a2b1e80e3db6056f4cd89a350c9a837cf021638f",
    "mode": "links",
-   "errors": [
-    "/de/auswahl/: URLError"
-   ],
-   "last_run": "2026-12-04T07:44:34+00:00",
-   "last_ok": "2026-12-04T04:34:16+00:00"
+   "errors": [],
+   "last_run": "2026-12-04T08:47:22+00:00",
+   "last_ok": "2026-12-04T08:47:22+00:00"
   },
   "clauss-kahl-merz": {
    "seen": {
@@ -5498,8 +5547,8 @@
    "fp:https://ckma.ch/": "bbe23a30fee762ac28902dd896c13cfd170a78f0",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:10+00:00",
-   "last_ok": "2026-12-04T07:44:10+00:00"
+   "last_run": "2026-12-04T08:47:22+00:00",
+   "last_ok": "2026-12-04T08:47:22+00:00"
   },
   "rapp-rapp": {
    "seen": {},
@@ -5509,7 +5558,7 @@
    "errors": [
     "/: URLError"
    ],
-   "last_run": "2026-12-04T07:44:10+00:00"
+   "last_run": "2026-12-04T08:47:22+00:00"
   },
   "monadnock": {
    "seen": {
@@ -5530,8 +5579,8 @@
    "fp:https://monadnock.nl/recent": "42c199f9d2303f0ec86d17aa930d578868fe9810",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-04T07:44:13+00:00",
-   "last_ok": "2026-12-04T07:44:13+00:00"
+   "last_run": "2026-12-04T08:47:25+00:00",
+   "last_ok": "2026-12-04T08:47:25+00:00"
   },
   "bergmeisterwolf": {
    "seen": {
@@ -5609,8 +5658,8 @@
    "fp:https://www.bergmeisterwolf.it/": "d3e6c29dbb62d4df692e28e2789f93dde18bba3c",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:11+00:00",
-   "last_ok": "2026-12-04T07:44:11+00:00"
+   "last_run": "2026-12-04T08:47:24+00:00",
+   "last_ok": "2026-12-04T08:47:24+00:00"
   },
   "wallimann-reichen": {
    "seen": {},
@@ -5620,7 +5669,7 @@
    "errors": [
     "/projekte/: HTTPError"
    ],
-   "last_run": "2026-12-04T07:44:10+00:00"
+   "last_run": "2026-12-04T08:47:23+00:00"
   },
   "svnm": {
    "seen": {
@@ -5825,8 +5874,8 @@
    "fp:https://svnm.eu/News": "6fefe93bb8a424d5ea868421984e7757743f77ca",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:11+00:00",
-   "last_ok": "2026-12-04T07:44:11+00:00"
+   "last_run": "2026-12-04T08:47:23+00:00",
+   "last_ok": "2026-12-04T08:47:23+00:00"
   },
   "loeliger-strub": {
    "seen": {
@@ -5944,9 +5993,30 @@
     "https://loeligerstrub.ch/nproject/gestaltungsplan-hofmatt-und-zweifamilienhaus-mueswangen": "2026-12-03T19:26:30+00:00",
     "https://loeligerstrub.ch/nproject/wohnueberbauung-paul-clairmont-zuerich": "2026-12-03T19:26:30+00:00",
     "https://loeligerstrub.ch/nproject/villa-am-see-meggen": "2026-12-03T19:26:30+00:00",
-    "https://loeligerstrub.ch/nproject/zentrumsplanung-stadtraum-alpenstrasse-zug": "2026-12-03T19:26:30+00:00"
+    "https://loeligerstrub.ch/nproject/zentrumsplanung-stadtraum-alpenstrasse-zug": "2026-12-03T19:26:30+00:00",
+    "https://loeligerstrub.ch/nproject/ueberbauung-moos-2-cham": "2026-12-04T08:47:23+00:00",
+    "https://loeligerstrub.ch/nproject/ueberbauung-moos-1-cham": "2026-12-04T08:47:24+00:00",
+    "https://loeligerstrub.ch/datenschutzerklaerung": "2026-12-04T08:47:25+00:00"
    },
    "projects": [
+    {
+     "url": "https://loeligerstrub.ch/datenschutzerklaerung",
+     "title": "→ DATENSCHUTZ",
+     "img": "https://loeligerstrub.ch/wp-content/uploads/LSlog_37_vecto_neu.svg",
+     "summary": "Wir nehmen den Schutz Ihrer Privatsphäre ernst – hier finden Sie unsere Datenschutzerklärung."
+    },
+    {
+     "url": "https://loeligerstrub.ch/nproject/ueberbauung-moos-1-cham",
+     "title": "Wohnüberbauung Moos-Cham Teilgebiet 1, Cham",
+     "img": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_585,h_439/https://loeligerstrub.ch/wp-content/uploads/Arazebra-17512-www-Gute-Bauten-Kanton-Zug-585x439.jpg",
+     "summary": "Wohn- und Gewerbeüberbauung am Gleisraum im Vorfeld des Zürcher Hauptbahnhofs. ARGE mit Adrian Streich Architekten. Bauherrschaft: SBB"
+    },
+    {
+     "url": "https://loeligerstrub.ch/nproject/ueberbauung-moos-2-cham",
+     "title": "Wohnüberbauung Moos-Cham Teilgebiet 2, Cham",
+     "img": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_585,h_439/https://loeligerstrub.ch/wp-content/uploads/1303-15-Goldener-Hase-Prix-Lignum-arc-award-Gute-Bauten-Kanton-Zug-585x439.jpg",
+     "summary": "Wohn- und Gewerbeüberbauung am Gleisraum im Vorfeld des Zürcher Hauptbahnhofs. ARGE mit Adrian Streich Architekten. Bauherrschaft: SBB"
+    },
     {
      "url": "https://loeligerstrub.ch/nproject/ersatzneubau-koechlistrasse-5-7-zuerich",
      "title": "Ersatzneubau Köchlistrasse 5, Zürich",
@@ -6231,21 +6301,6 @@
      "url": "https://loeligerstrub.ch/nproject/liegenschaft-kornhaus-ro%cc%88telstrasse-zuerich",
      "title": "Liegenschaft Kornhaus-/Rötelstrasse, Zürich",
      "img": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_585,h_504/https://loeligerstrub.ch/wp-content/uploads/1702_A-Porta_600-585x504.jpg"
-    },
-    {
-     "url": "https://loeligerstrub.ch/nproject/gemeinschaftliches-wohnen-k69-zuerich",
-     "title": "Gemeinschaftliches Wohnen K69, Zürich",
-     "img": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_585,h_927/https://loeligerstrub.ch/wp-content/uploads/Fassade-585x927.jpg"
-    },
-    {
-     "url": "https://loeligerstrub.ch/nproject/sanierung-gescha%cc%88ftshaus-gartenstrasse-14-zuerich-selnau",
-     "title": "Sanierung Geschäftshaus Gartenstrasse 14, Zürich-Selnau",
-     "img": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_585,h_299/https://loeligerstrub.ch/wp-content/uploads/1603_Geschaeftshaus-Gartenstrasse_600-585x299.jpg"
-    },
-    {
-     "url": "https://loeligerstrub.ch/nproject/wohnhaeuser-schneebeliweg-zuerich-altstetten",
-     "title": "Wohnhäuser Schneebeliweg, Zürich-Altstetten",
-     "img": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_585,h_394/https://loeligerstrub.ch/wp-content/uploads/1401_Wohnhaeuser-Schneebeliweg_600-585x394.jpg"
     }
    ],
    "feed_checked": "2026-12-03T19:26:28+00:00",
@@ -6255,8 +6310,8 @@
    "fp:https://loeligerstrub.ch/wettbewerbe-studien": "5ef42038d0b57778501c9a014f5f642ab13a2d28",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:12+00:00",
-   "last_ok": "2026-12-04T07:44:12+00:00"
+   "last_run": "2026-12-04T08:47:27+00:00",
+   "last_ok": "2026-12-04T08:47:27+00:00"
   },
   "summacumfemmer": {
    "seen": {
@@ -6329,8 +6384,8 @@
    "fp:https://www.summacumfemmer.com/": "f479ccb18e1d9e491385995135848a5a88724f8a",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:11+00:00",
-   "last_ok": "2026-12-04T07:44:11+00:00"
+   "last_run": "2026-12-04T08:47:24+00:00",
+   "last_ok": "2026-12-04T08:47:24+00:00"
   },
   "caruso-st-john": {
    "seen": {
@@ -6499,9 +6554,37 @@
     "https://carusostjohn.com/projects/programme/school": "2026-12-03T19:26:36+00:00",
     "https://carusostjohn.com/projects/programme/university": "2026-12-03T19:26:36+00:00",
     "https://carusostjohn.com/projects/programme/workshop": "2026-12-03T19:26:36+00:00",
-    "https://carusostjohn.com/projects/programme/zoo": "2026-12-03T19:26:36+00:00"
+    "https://carusostjohn.com/projects/programme/zoo": "2026-12-03T19:26:36+00:00",
+    "https://carusostjohn.com/news/2026/06/29/office-building-stampfenbachstrasse": "2026-12-04T08:47:24+00:00",
+    "https://carusostjohn.com/projects/office-building-stampfenbachstrasse": "2026-12-04T08:47:26+00:00",
+    "https://carusostjohn.com/projects/office-building-escher-wyss-platz": "2026-12-04T08:47:28+00:00",
+    "https://carusostjohn.com/projects/programme/office-building": "2026-12-04T08:47:29+00:00"
    },
    "projects": [
+    {
+     "url": "https://carusostjohn.com/projects/programme/office-building",
+     "title": "Office building",
+     "img": "https://carusostjohn.com/media/images/projects/royale-belge/BtGeLIbqXDa7_900x600.jpg",
+     "summary": "View office building projects by Caruso St John Architects."
+    },
+    {
+     "url": "https://carusostjohn.com/projects/office-building-escher-wyss-platz",
+     "title": "Office Building, Escher Wyss Platz Office Building, Escher Wyss Platz Zurich, Switzerland 2017–2020",
+     "img": "https://carusostjohn.com/media/images/projects/office-building-escher-wyss-platz/u_tbdu37BeK7_1280x1280.jpg",
+     "summary": "This new office building close to Escher-Wyss Platz by Caruso St John, engages with the borough's dynamic gentrification, while still connecting with the quarter’s industrial history."
+    },
+    {
+     "url": "https://carusostjohn.com/projects/office-building-stampfenbachstrasse",
+     "title": "Office Building, Stampfenbachstrasse Office Building, Stampfenbachstrasse Zurich, Switzerland 2020–2026",
+     "img": "https://carusostjohn.com/media/images/projects/office-building-stampfenbachstrasse/rCifJ_DzFNyv_1280x1280.jpg",
+     "summary": "This commission for the AXA insurance company involves the replacement of a 1920s office building and was an opportunity to make a classic city building —a quiet and constant feature at the centre of Zurich— built flexibly and for the long-term, with a…"
+    },
+    {
+     "url": "https://carusostjohn.com/news/2026/06/29/office-building-stampfenbachstrasse",
+     "title": "Office Building, Stampfenbachstrasse Zurich, Switzerland",
+     "img": "https://carusostjohn.com/media/images/updates/2026/06/aJzNOkoTzw40_320x320.jpg",
+     "summary": "Zurich, Switzerland. The construction of a new office building for insurance company AXA has now been completed on Stampfenbachstrasse in Zurich."
+    },
     {
      "url": "https://carusostjohn.com/news/2026/11/25/durolux-papieri-areal-starts-site",
      "title": "Durolux Papieri-Areal starts on site Cham, Switzerland",
@@ -6781,26 +6864,6 @@
      "url": "https://carusostjohn.com/projects/st-jakob-stiftung",
      "title": "St Jakob Foundation St Jakob Foundation Zurich, Switzerland 2013–2018",
      "img": "https://carusostjohn.com/media/images/projects/st-jakob-stiftung/XrE07oQcUm8-_1280x1280.jpg"
-    },
-    {
-     "url": "https://carusostjohn.com/projects/paulaner-housing",
-     "title": "Paulaner Housing Paulaner Housing Munich, Germany 2013–2020",
-     "img": "https://carusostjohn.com/media/images/projects/paulaner-housing/eqgkPabE0uW5_1280x1280.jpg"
-    },
-    {
-     "url": "https://carusostjohn.com/projects/stocklin-areal",
-     "title": "Stöcklin Areal Stöcklin Areal Aesch-Reinach, Switzerland 2017–2026",
-     "img": "https://carusostjohn.com/media/images/projects/stocklin-areal/8A69HK9fGtuy_1280x1280.jpg"
-    },
-    {
-     "url": "https://carusostjohn.com/projects/gutstrasse-cooperative-housing",
-     "title": "BiG Cooperative Housing Im Gut BiG Cooperative Housing Im Gut Zurich, Switzerland 2020–2026",
-     "img": "https://carusostjohn.com/media/images/projects/gutstrasse-cooperative-housing/NjnKUkw3I4WC_1280x1280.jpg"
-    },
-    {
-     "url": "https://carusostjohn.com/projects/hardturm-areal-zurich",
-     "title": "Hardturm Areal Hardturm Areal Zurich, Switzerland 2016–present",
-     "img": "https://carusostjohn.com/media/images/projects/hardturm-areal-zurich/vJsQvoAV468n_1280x1280.jpg"
     }
    ],
    "feed_checked": "2026-12-03T19:26:30+00:00",
@@ -6809,22 +6872,22 @@
    "fp:https://carusostjohn.com/projects": "0bc268eafd7b0b0108da961c53577510a5970b1e",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:12+00:00",
-   "last_ok": "2026-12-04T07:44:12+00:00"
+   "last_run": "2026-12-04T08:47:30+00:00",
+   "last_ok": "2026-12-04T08:47:30+00:00"
   },
   "miroslav-sik": {
    "seen": {},
    "projects": [],
    "errors": [],
-   "last_run": "2026-12-04T07:44:11+00:00",
-   "last_ok": "2026-12-04T07:44:11+00:00"
+   "last_run": "2026-12-04T08:47:24+00:00",
+   "last_ok": "2026-12-04T08:47:24+00:00"
   },
   "peter-maerkli": {
    "seen": {},
    "projects": [],
    "errors": [],
-   "last_run": "2026-12-04T07:44:11+00:00",
-   "last_ok": "2026-12-04T07:44:11+00:00"
+   "last_run": "2026-12-04T08:47:24+00:00",
+   "last_ok": "2026-12-04T08:47:24+00:00"
   },
   "vecsey-schmidt": {
    "seen": {
@@ -6872,8 +6935,8 @@
    "fp:https://vsarch.ch/projects": "5ea0218f7acd8e51aa7bdf6844d64030ed0dcb4c",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:12+00:00",
-   "last_ok": "2026-12-04T07:44:12+00:00"
+   "last_run": "2026-12-04T08:47:25+00:00",
+   "last_ok": "2026-12-04T08:47:25+00:00"
   },
   "veldwerk": {
    "seen": {
@@ -6937,8 +7000,8 @@
    "fp:https://veldwerk.cargo.site/": "0e16da342f9367789a4d9d799e785a175d16a083",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:12+00:00",
-   "last_ok": "2026-12-04T07:44:12+00:00"
+   "last_run": "2026-12-04T08:47:25+00:00",
+   "last_ok": "2026-12-04T08:47:25+00:00"
   },
   "onsitestudio": {
    "seen": {
@@ -7094,8 +7157,8 @@
    "fp:https://onsitestudio.it/projects": "a1b30dde625eedc8ce1e5804e1500efdb4eae058",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:14+00:00",
-   "last_ok": "2026-12-04T07:44:14+00:00"
+   "last_run": "2026-12-04T08:47:26+00:00",
+   "last_ok": "2026-12-04T08:47:26+00:00"
   },
   "continentale": {
    "seen": {
@@ -7197,8 +7260,8 @@
    "fp:https://continentale.ch/archive": "24005e297bf16db7e9f3b84b7888475b88a00fdb",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:14+00:00",
-   "last_ok": "2026-12-04T07:44:14+00:00"
+   "last_run": "2026-12-04T08:47:26+00:00",
+   "last_ok": "2026-12-04T08:47:26+00:00"
   },
   "barozzi-veiga": {
    "seen": {
@@ -7274,9 +7337,16 @@
     "https://barozziveiga.com/projects/library-and-student-center": "2026-12-03T19:26:38+00:00",
     "https://barozziveiga.com/projects/agrarian-studies-institute": "2026-12-03T19:26:38+00:00",
     "https://barozziveiga.com/projects/private-residence-ordos": "2026-12-03T19:26:38+00:00",
-    "https://barozziveiga.com/projects/puez-odle-visitor-center": "2026-12-03T19:26:38+00:00"
+    "https://barozziveiga.com/projects/puez-odle-visitor-center": "2026-12-03T19:26:38+00:00",
+    "https://barozziveiga.com/projects/offices-for-the-deutsche-bundestag": "2026-12-04T08:47:27+00:00"
    },
    "projects": [
+    {
+     "url": "https://barozziveiga.com/projects/offices-for-the-deutsche-bundestag",
+     "title": "Offices for the Deutsche Bundestag Berlin , Germany Germany 2013 Offices",
+     "img": null,
+     "summary": ""
+    },
     {
      "url": "https://barozziveiga.com/projects/groeninge-abbey-art-and-exhibition-space",
      "title": "Go to project",
@@ -7571,11 +7641,6 @@
      "url": "https://barozziveiga.com/projects/theater",
      "title": "Teatre de L'Artesà El Prat de Llobregat , Spain Spain 2015 Auditorium",
      "img": null
-    },
-    {
-     "url": "https://barozziveiga.com/projects/berggruen-institute-on-governance",
-     "title": "Berggruen Institute on Governance Los Angeles , United States United States 2015 Offices",
-     "img": null
     }
    ],
    "feed_checked": "2026-12-03T19:26:33+00:00",
@@ -7584,8 +7649,8 @@
    "fp:https://barozziveiga.com/projects": "a12cfb19043cdc665c6f7defde68e6ffad794975",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:14+00:00",
-   "last_ok": "2026-12-04T07:44:14+00:00"
+   "last_run": "2026-12-04T08:47:27+00:00",
+   "last_ok": "2026-12-04T08:47:27+00:00"
   },
   "abraha-achermann": {
    "seen": {
@@ -7621,8 +7686,8 @@
    "fp:https://www.abrahachermann.com/info/news": "35ea1129edb4ee514716655eb24e2bec8000d2bf",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:13+00:00",
-   "last_ok": "2026-12-04T07:44:13+00:00"
+   "last_run": "2026-12-04T08:47:26+00:00",
+   "last_ok": "2026-12-04T08:47:26+00:00"
   },
   "v": {
    "seen": {
@@ -7718,8 +7783,8 @@
    "fp:https://www.vplus.org/": "763ed673ee3265f5a1094f9a5cadf5c0b2564420",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:13+00:00",
-   "last_ok": "2026-12-04T07:44:13+00:00"
+   "last_run": "2026-12-04T08:47:26+00:00",
+   "last_ok": "2026-12-04T08:47:26+00:00"
   },
   "awwscz": {
    "seen": {
@@ -7746,9 +7811,16 @@
     "https://www.awwscz.de/content/shk.html": "2026-12-03T19:26:39+00:00",
     "https://www.awwscz.de/content/sbp.html": "2026-12-03T19:26:39+00:00",
     "https://www.awwscz.de/content/baf.html": "2026-12-03T19:26:39+00:00",
-    "https://www.awwscz.de/content/fmp.html": "2026-12-03T19:26:39+00:00"
+    "https://www.awwscz.de/content/fmp.html": "2026-12-03T19:26:39+00:00",
+    "https://www.awwscz.de/privacy.html": "2026-12-04T08:47:27+00:00"
    },
    "projects": [
+    {
+     "url": "https://www.awwscz.de/privacy.html",
+     "title": "Impressum & Datenschutz",
+     "img": "https://www.awwscz.de/template/close.png",
+     "summary": "WESTNER SCHÜHRER ZÖHRER Architekten und Stadtplaner"
+    },
     {
      "url": "https://www.awwscz.de/info.html",
      "title": "WESTNER SCHÜHRER ZÖHRER",
@@ -7875,8 +7947,8 @@
    "fp:https://www.awwscz.de/projects.html": "6caab8f850d873828c4579843c0a4ac9b137003b",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:13+00:00",
-   "last_ok": "2026-12-04T07:44:13+00:00"
+   "last_run": "2026-12-04T08:47:27+00:00",
+   "last_ok": "2026-12-04T08:47:27+00:00"
   },
   "assemble": {
    "seen": {
@@ -8287,8 +8359,8 @@
    "fp:https://assemblestudio.co.uk/projects": "903519555558c03756a0bf9287f99c4033d41efb",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:13+00:00",
-   "last_ok": "2026-12-04T07:44:13+00:00"
+   "last_run": "2026-12-04T08:47:27+00:00",
+   "last_ok": "2026-12-04T08:47:27+00:00"
   },
   "huetten-palaeste": {
    "seen": {
@@ -8635,8 +8707,8 @@
    "fp:https://www.huettenundpalaeste.de/work": "6a90b9347c818d7e5f68372874aa89ee32ccc459",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:16+00:00",
-   "last_ok": "2026-12-04T07:44:16+00:00"
+   "last_run": "2026-12-04T08:47:29+00:00",
+   "last_ok": "2026-12-04T08:47:29+00:00"
   },
   "kim-nalleweg": {
    "seen": {},
@@ -8646,8 +8718,8 @@
    "fp:https://www.kimnalleweg.com/": "6613b6de8324a77dad100eb0b5da85de4fd8ed42",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-04T07:44:14+00:00",
-   "last_ok": "2026-12-04T07:44:14+00:00"
+   "last_run": "2026-12-04T08:47:27+00:00",
+   "last_ok": "2026-12-04T08:47:27+00:00"
   },
   "tim-peeters": {
    "seen": {
@@ -9025,8 +9097,8 @@
    "fp:https://timpeeters.eu/tag/selected": "202909b2ec2709db9f3f5c15efa3ac5cf627e045",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:15+00:00",
-   "last_ok": "2026-12-04T07:44:15+00:00"
+   "last_run": "2026-12-04T08:47:30+00:00",
+   "last_ok": "2026-12-04T08:47:30+00:00"
   },
   "rapin-saiz": {
    "seen": {
@@ -9068,8 +9140,8 @@
    "fp:https://www.rapinsaiz.ch/": "dc022d7b6e3e9bb1d012c5b4e3d74551f5b6fcbc",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:14+00:00",
-   "last_ok": "2026-12-04T07:44:14+00:00"
+   "last_run": "2026-12-04T08:47:28+00:00",
+   "last_ok": "2026-12-04T08:47:28+00:00"
   },
   "bovenbouw": {
    "seen": {
@@ -9386,8 +9458,8 @@
    "fp:https://bovenbouw.be/projects": "eb05e06aa3dd578b24406b170414200dd90c3248",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:16+00:00",
-   "last_ok": "2026-12-04T07:44:16+00:00"
+   "last_run": "2026-12-04T08:47:30+00:00",
+   "last_ok": "2026-12-04T08:47:30+00:00"
   },
   "jo-taillieu": {
    "seen": {
@@ -9795,8 +9867,8 @@
    "fp:https://www.jotaillieu.com/": "31210ee68c2e11910d05905139e5b60799c8e31f",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:16+00:00",
-   "last_ok": "2026-12-04T07:44:16+00:00"
+   "last_run": "2026-12-04T08:47:30+00:00",
+   "last_ok": "2026-12-04T08:47:30+00:00"
   },
   "septembre": {
    "seen": {
@@ -9872,8 +9944,8 @@
    "fp:https://septembrearchitecture.com/Projects": "266f7be9425704a2fa4dd24699f02c0828f13b6a",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:15+00:00",
-   "last_ok": "2026-12-04T07:44:15+00:00"
+   "last_run": "2026-12-04T08:47:28+00:00",
+   "last_ok": "2026-12-04T08:47:28+00:00"
   },
   "ouest": {
    "seen": {
@@ -10311,8 +10383,8 @@
    "fp:https://www.ouest.be/": "0644b073cb6ea1b44968339c56efdc09367dd8fa",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:22+00:00",
-   "last_ok": "2026-12-04T07:44:22+00:00"
+   "last_run": "2026-12-04T08:47:33+00:00",
+   "last_ok": "2026-12-04T08:47:33+00:00"
   },
   "rwpa": {
    "seen": {
@@ -10540,8 +10612,8 @@
    "fp:https://www.rwpa.ch/": "de08d058e0b04672b615ac7ff9b41fe12116d769",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:15+00:00",
-   "last_ok": "2026-12-04T07:44:15+00:00"
+   "last_run": "2026-12-04T08:47:29+00:00",
+   "last_ok": "2026-12-04T08:47:29+00:00"
   },
   "adrian-streich": {
    "seen": {
@@ -10811,15 +10883,15 @@
    "fp:https://www.adrianstreich.ch/werkliste": "2670e8e04a92f350c1321b73a4e6b6d8458df46a",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:16+00:00",
-   "last_ok": "2026-12-04T07:44:16+00:00"
+   "last_run": "2026-12-04T08:47:30+00:00",
+   "last_ok": "2026-12-04T08:47:30+00:00"
   },
   "werck": {
    "seen": {},
    "projects": [],
    "errors": [],
-   "last_run": "2026-12-04T07:44:15+00:00",
-   "last_ok": "2026-12-04T07:44:15+00:00"
+   "last_run": "2026-12-04T08:47:29+00:00",
+   "last_ok": "2026-12-04T08:47:29+00:00"
   },
   "atelier-nu": {
    "seen": {},
@@ -10829,8 +10901,8 @@
    "fp:https://www.atelier-nu.ch/": "de661841aa9879ad78037c8ee9be65a5de248972",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-04T07:44:15+00:00",
-   "last_ok": "2026-12-04T07:44:15+00:00"
+   "last_run": "2026-12-04T08:47:29+00:00",
+   "last_ok": "2026-12-04T08:47:29+00:00"
   },
   "studiolo": {
    "seen": {
@@ -10974,11 +11046,319 @@
    "fp:https://studiolo.land/": "9ac01248836be0ec9ce6b587f1f15267e9a9bc29",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-04T07:44:16+00:00",
-   "last_ok": "2026-12-04T07:44:16+00:00"
+   "last_run": "2026-12-04T08:47:29+00:00",
+   "last_ok": "2026-12-04T08:47:29+00:00"
   }
  },
  "items": [
+  {
+   "id": "5b3db4ab6b24",
+   "source": "caruso-st-john",
+   "kind": "neu",
+   "title": "Office building",
+   "url": "https://carusostjohn.com/projects/programme/office-building",
+   "img": "https://carusostjohn.com/media/images/projects/royale-belge/BtGeLIbqXDa7_900x600.jpg",
+   "summary": "View office building projects by Caruso St John Architects.",
+   "date": "2026-12-04T08:47:30+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "2aeabe1d5cab",
+   "source": "buchner-bruendler",
+   "kind": "neu",
+   "title": "Baustellenbesuch, Eisenbahnweg Basel",
+   "url": "https://bbarc.ch/baustellenbesuch-eisenbahnweg-basel",
+   "img": "https://bbarc.ch/imager/bbarcimages/3670/00_highlight_199_EBW_Bornand_01_web_08ead82dd3419cbba801844af25e66d6.jpg",
+   "summary": "Buchner Bründler Architekten BSA SIA sind ein Architekturbüro mit Sitz in Basel.",
+   "date": "2026-12-04T08:47:29+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "82fe71736418",
+   "source": "buchner-bruendler",
+   "kind": "neu",
+   "title": "00 Highlight Buero Web Crop",
+   "url": "https://bbarc.ch/büroreise-belgien",
+   "img": "https://bbarc.ch/imager/bbarcimages/2881/00_highlight_buero_web_crop_0eb58ba2718c9061cf069b04647eca00.jpg",
+   "summary": "",
+   "date": "2026-12-04T08:47:29+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "fbea6bb6835d",
+   "source": "caruso-st-john",
+   "kind": "neu",
+   "title": "Office Building, Escher Wyss Platz Office Building, Escher Wyss Platz Zurich, Switzerland 2017–2020",
+   "url": "https://carusostjohn.com/projects/office-building-escher-wyss-platz",
+   "img": "https://carusostjohn.com/media/images/projects/office-building-escher-wyss-platz/u_tbdu37BeK7_1280x1280.jpg",
+   "summary": "This new office building close to Escher-Wyss Platz by Caruso St John, engages with the borough's dynamic gentrification, while still connecting with the quarter’s industrial history.",
+   "date": "2026-12-04T08:47:29+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "1b4c584494a0",
+   "source": "caruso-st-john",
+   "kind": "neu",
+   "title": "Office Building, Stampfenbachstrasse Office Building, Stampfenbachstrasse Zurich, Switzerland 2020–2026",
+   "url": "https://carusostjohn.com/projects/office-building-stampfenbachstrasse",
+   "img": "https://carusostjohn.com/media/images/projects/office-building-stampfenbachstrasse/rCifJ_DzFNyv_1280x1280.jpg",
+   "summary": "This commission for the AXA insurance company involves the replacement of a 1920s office building and was an opportunity to make a classic city building —a quiet and constant feature at the centre of Zurich— built flexibly and for the long-term, with a…",
+   "date": "2026-12-04T08:47:28+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "ed7e65c4366e",
+   "source": "buchner-bruendler",
+   "kind": "neu",
+   "title": "KONTAKT/IMPRESSUM",
+   "url": "https://bbarc.ch/kontakt-impressum",
+   "img": "https://bbarc.ch/images/entriesImages/00_Buero_Portrait_Mark_Niedermann_12682_web.jpg",
+   "summary": "Buchner Bründler Architekten BSA SIA sind ein Architekturbüro mit Sitz in Basel.",
+   "date": "2026-12-04T08:47:27+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "d59d9000a7df",
+   "source": "buchner-bruendler",
+   "kind": "neu",
+   "title": "226 Highlight WDR Baustelle 01",
+   "url": "https://bbarc.ch/baustellenbesuch-wdr-köln",
+   "img": "https://bbarc.ch/imager/bbarcimages/23464/226_Highlight_WDR-Baustelle_01_08ead82dd3419cbba801844af25e66d6.jpg",
+   "summary": "",
+   "date": "2026-12-04T08:47:27+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "54d79e2bd5ae",
+   "source": "buchner-bruendler",
+   "kind": "neu",
+   "title": "00 highlight Ausstellung AFZ Ludovic 01 web f6cd602835d9e2685a1531675dea5b96",
+   "url": "https://bbarc.ch/carte-blanche-in-zürich-raumbuch",
+   "img": "https://bbarc.ch/imager/bbarcimages/20201/00_highlight_Ausstellung_AFZ_Ludovic_01_web_f6cd602835d9e2685a1531675dea5b96_0eb58ba2718c9061cf069b04647eca00.jpg",
+   "summary": "",
+   "date": "2026-12-04T08:47:27+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "5ff02a9114c1",
+   "source": "barozzi-veiga",
+   "kind": "neu",
+   "title": "Offices for the Deutsche Bundestag Berlin , Germany Germany 2013 Offices",
+   "url": "https://barozziveiga.com/projects/offices-for-the-deutsche-bundestag",
+   "img": null,
+   "summary": "",
+   "date": "2026-12-04T08:47:27+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "f68015188d88",
+   "source": "awwscz",
+   "kind": "neu",
+   "title": "Impressum & Datenschutz",
+   "url": "https://www.awwscz.de/privacy.html",
+   "img": "https://www.awwscz.de/template/close.png",
+   "summary": "WESTNER SCHÜHRER ZÖHRER Architekten und Stadtplaner",
+   "date": "2026-12-04T08:47:27+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "ce7b7a84a9d9",
+   "source": "pool-architekten",
+   "kind": "neu",
+   "title": "0024 Überbauung Aarepark",
+   "url": "https://www.poolarch.ch/projekte/ueberbauung-aarepark",
+   "img": "https://poolarch.fra1.cdn.digitaloceanspaces.com/imager/assetscommon/project/40435/40436/0024_MOD_091012_001_Wohnungsmodell_sw_web_f6023ed641ab3a1db5d298800e190ed4.jpg",
+   "summary": "WohnüberbauungProjektwettbewerb, 1999Aarepark 5000 Aarau",
+   "date": "2026-12-04T08:47:26+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "44dca8f8eb1a",
+   "source": "loeliger-strub",
+   "kind": "neu",
+   "title": "→ DATENSCHUTZ",
+   "url": "https://loeligerstrub.ch/datenschutzerklaerung",
+   "img": "https://loeligerstrub.ch/wp-content/uploads/LSlog_37_vecto_neu.svg",
+   "summary": "Wir nehmen den Schutz Ihrer Privatsphäre ernst – hier finden Sie unsere Datenschutzerklärung.",
+   "date": "2026-12-04T08:47:26+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "9db5b9706e51",
+   "source": "ppag",
+   "kind": "neu",
+   "title": "privacy policy",
+   "url": "https://www.ppag.at/de/datenschutzerklaerung",
+   "img": "https://www.ppag.at/wp-content/themes/_tk-master/includes/img/logo.png",
+   "summary": "Datenschutzerklärung Wir legen großen Wert auf den Schutz Ihrer Daten. Um Sie in vollem Umfang über die Verwendung personenbezogener Daten zu informieren, bitten wir Sie die folgenden Datenschutzhinweise zur Kenntnis zu nehmen. Geltungsbereich Diese…",
+   "date": "2026-12-04T08:47:25+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "84d568c66bef",
+   "source": "pool-architekten",
+   "kind": "neu",
+   "title": "0071 Bürogebäude Nordhaus",
+   "url": "https://www.poolarch.ch/projekte/buerogebaeude-nordhaus",
+   "img": "https://poolarch.fra1.cdn.digitaloceanspaces.com/imager/assetscommon/project/41418/41419/0071_VIS_010305_001_Ansicht1_web_f6023ed641ab3a1db5d298800e190ed4.jpg",
+   "summary": "GeschäftshausProjektwettbewerb 20015400 Baden",
+   "date": "2026-12-04T08:47:25+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "6c3b893e5ae1",
+   "source": "loeliger-strub",
+   "kind": "neu",
+   "title": "Wohnüberbauung Moos-Cham Teilgebiet 1, Cham",
+   "url": "https://loeligerstrub.ch/nproject/ueberbauung-moos-1-cham",
+   "img": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_585,h_439/https://loeligerstrub.ch/wp-content/uploads/Arazebra-17512-www-Gute-Bauten-Kanton-Zug-585x439.jpg",
+   "summary": "Wohn- und Gewerbeüberbauung am Gleisraum im Vorfeld des Zürcher Hauptbahnhofs. ARGE mit Adrian Streich Architekten. Bauherrschaft: SBB",
+   "date": "2026-12-04T08:47:25+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "90509d040c6f",
+   "source": "caruso-st-john",
+   "kind": "neu",
+   "title": "Office Building, Stampfenbachstrasse Zurich, Switzerland",
+   "url": "https://carusostjohn.com/news/2026/06/29/office-building-stampfenbachstrasse",
+   "img": "https://carusostjohn.com/media/images/updates/2026/06/aJzNOkoTzw40_320x320.jpg",
+   "summary": "Zurich, Switzerland. The construction of a new office building for insurance company AXA has now been completed on Stampfenbachstrasse in Zurich.",
+   "date": "2026-12-04T08:47:25+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "31161209c035",
+   "source": "hild-und-k",
+   "kind": "neu",
+   "title": "Datenschutzerklärung",
+   "url": "https://www.hildundk.de/datenschutzerklaerung",
+   "img": "https://www.hildundk.de/wp-content/plugins/cookie-law-info/legacy/public/images/logo-cookieyes.svg",
+   "summary": "",
+   "date": "2026-12-04T08:47:24+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "1247dc6de0a4",
+   "source": "pool-architekten",
+   "kind": "neu",
+   "title": "0229.1 Büro- und Wohnhaus Laur-Park",
+   "url": "https://www.poolarch.ch/projekte/buero-und-wohnhaus-laur-park",
+   "img": "https://poolarch.fra1.cdn.digitaloceanspaces.com/imager/assetscommon/project/11305/11323/0229_FOT_230209_370_Georg_Aerni_web_f6023ed641ab3a1db5d298800e190ed4.jpg",
+   "summary": "Bürogebäude mit WohngeschossStudienauftrag 2009, 1.Preis Ausführung 2010-2012 Laur-Park 5200 Brugg",
+   "date": "2026-12-04T08:47:24+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "7b619878cbc6",
+   "source": "loeliger-strub",
+   "kind": "neu",
+   "title": "Wohnüberbauung Moos-Cham Teilgebiet 2, Cham",
+   "url": "https://loeligerstrub.ch/nproject/ueberbauung-moos-2-cham",
+   "img": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_585,h_439/https://loeligerstrub.ch/wp-content/uploads/1303-15-Goldener-Hase-Prix-Lignum-arc-award-Gute-Bauten-Kanton-Zug-585x439.jpg",
+   "summary": "Wohn- und Gewerbeüberbauung am Gleisraum im Vorfeld des Zürcher Hauptbahnhofs. ARGE mit Adrian Streich Architekten. Bauherrschaft: SBB",
+   "date": "2026-12-04T08:47:24+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "3c5153bfb1f1",
+   "source": "pool-architekten",
+   "kind": "neu",
+   "title": "0292 Bürogebäude Alfred-Escher-Strasse",
+   "url": "https://www.poolarch.ch/projekte/buerogebaeude-alfred-escher-strasse",
+   "img": "https://poolarch.fra1.cdn.digitaloceanspaces.com/imager/assetscommon/project/18836/18840/0292_FOT_160601_311_Arazebra_web_f6023ed641ab3a1db5d298800e190ed4.jpg",
+   "summary": "Gesamtsanierung Gebäudehülle und Haustechnik Studienauftrag 2012, 1. Preis Ausführung 2013-2015Alfred Escher-Strasse 50-60 8002 Zürich",
+   "date": "2026-12-04T08:47:23+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "2fb9b36f0cbe",
+   "source": "ppag",
+   "kind": "neu",
+   "title": "Datenschutzerklärung",
+   "url": "https://www.ppag.at/datenschutzerklaerung",
+   "img": "https://www.ppag.at/wp-content/themes/_tk-master/includes/img/logo.png",
+   "summary": "Datenschutzerklärung Wir legen großen Wert auf den Schutz Ihrer Daten. Um Sie in vollem Umfang über die Verwendung personenbezogener Daten zu informieren, bitten wir Sie die folgenden Datenschutzhinweise zur Kenntnis zu nehmen. Geltungsbereich Diese…",
+   "date": "2026-12-04T08:47:22+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "8dcba8913be6",
+   "source": "pool-architekten",
+   "kind": "neu",
+   "title": "0333 Bürogebäude Austrasse",
+   "url": "https://www.poolarch.ch/projekte/buerogebaeude-austrasse",
+   "img": "https://poolarch.fra1.cdn.digitaloceanspaces.com/imager/assetscommon/project/3013/3020/0333_PWB_141120_001_Aussenbild_web_f6023ed641ab3a1db5d298800e190ed4.jpg",
+   "summary": "Gesamterneuerung BürogebäudeStudie 2014 / 2015, 1. PreisAustrasse 44 + 46 8045 Zürich",
+   "date": "2026-12-04T08:47:22+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "bc78746ecb24",
+   "source": "hild-und-k",
+   "kind": "neu",
+   "title": "Heimat auf Zeit",
+   "url": "https://www.hildundk.de/uebernachtungschutz-oeffnet-seine-pforten",
+   "img": "https://www.hildundk.de/wp-content/uploads/2024/05/AmelieGeiger-25.jpg",
+   "summary": "Am 6. Mai wurde das Hilfsangebot für obdachlose Menschen, bisher behelfsmäßig in der ehemaligen Bayernkaserne untergebracht, am neuen Standort eröffnet.",
+   "date": "2026-12-04T08:47:21+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "052901bc60d6",
+   "source": "lacaton-vassal",
+   "kind": "neu",
+   "title": "disclaimer",
+   "url": "http://www.lacatonvassal.com/disclaimer.php",
+   "img": "https://www.lacatonvassal.com/img/invis.gif",
+   "summary": "lacaton & vassal",
+   "date": "2026-12-04T08:47:21+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "07059174ad8b",
+   "source": "pool-architekten",
+   "kind": "neu",
+   "title": "0367 Überbauung Langäri",
+   "url": "https://www.poolarch.ch/projekte/ueberbauung-langaeri",
+   "img": "https://poolarch.fra1.cdn.digitaloceanspaces.com/imager/assetscommon/project/39392/39396/0367_SKZ_180507_001_Eingang_web_f6023ed641ab3a1db5d298800e190ed4.jpg",
+   "summary": "Wohnüberbauung Skizzenkonkurrenzverfahren 2018Langäristrasse 6/8/10/12 8117 Fällanden",
+   "date": "2026-12-04T08:47:21+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "aaceec09dc48",
+   "source": "bel-sozietaet-fuer-architektur",
+   "kind": "update",
+   "title": "Website wurde aktualisiert",
+   "url": "https://bel.cx/projects/",
+   "img": null,
+   "summary": "BeL",
+   "date": "2026-12-04T08:47:20+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "1f120d555414",
+   "source": "lacaton-vassal",
+   "kind": "neu",
+   "title": "agence / office",
+   "url": "https://www.lacatonvassal.com/office.php",
+   "img": "https://www.lacatonvassal.com/img/invis.gif",
+   "summary": "lacaton & vassal",
+   "date": "2026-12-04T08:47:20+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
+  {
+   "id": "49d5f069c411",
+   "source": "rustler-schriever",
+   "kind": "neu",
+   "title": "KONTAKT",
+   "url": "https://www.rustlerschriever.com/kontakt.html",
+   "img": "https://www.rustlerschriever.com/images/blank.gif?crc=4208392903",
+   "summary": "Webseite des Berliner Architekturbüros RUSTLER SCHRIEVER, Bauen im denkmalgeschützten Bestand · Architektur · Räume · Ausstellungen · Bühnenbild",
+   "date": "2026-12-04T08:47:18+00:00",
+   "found": "2026-12-04T08:47:33+00:00"
+  },
   {
    "id": "ecce1827e03a",
    "source": "bel-sozietaet-fuer-architektur",
@@ -12872,5 +13252,5 @@
    "found": "2026-12-03T19:26:49+00:00"
   }
  ],
- "updated": "2026-12-04T07:44:34+00:00"
+ "updated": "2026-12-04T08:47:33+00:00"
 }
