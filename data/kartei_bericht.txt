@@ -1,5 +1,5 @@
-Kartei-Bericht 2026-12-04T14:14:51+00:00
-2398 Projekte in 37 Büros
+Kartei-Bericht 2026-12-04T14:50:00+00:00
+2413 Projekte in 37 Büros
 
 Büro                               gefunden geladen offen  Bild  Jahr   Ort Bauh.  Typ.  Fehler
 Hild und K                              305     297     0   92%   16%   31%    0%   60%  
@@ -21,7 +21,7 @@ Max Dudler                              189     185     0  100%    0%   98%   93
 Lacaton & Vassal                        245       0     0    0%    0%    0%    0%    0%  
 Florian Nagler Architekten                8       8     0  100%    0%   12%    0%  100%  
 Lütjens Padmanabhan                      10      10     0  100%    0%   90%   90%   80%  
-Pool Architekten                        487     359   128  100%    4%   64%   66%   91%  
+Pool Architekten                        487     374     8  100%    4%   64%   65%   91%  
 Buchner Bründler                        121      90     0  100%   67%   81%   59%  100%  
 Thomas K. Keller Architekten              0       0     0    0%    0%    0%    0%    0%  
 JDVIV                                     0       0     0    0%    0%    0%    0%    0%  /projects/: HTTPError
