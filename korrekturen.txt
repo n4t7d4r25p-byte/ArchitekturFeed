@@ -1,0 +1,18 @@
+# Korrekturen für die Kartei
+#
+# Die Tags entstehen automatisch aus den Texten der Büro-Websites und sind Vorschläge.
+# Hier korrigierst du einzelne Projekte. Eine Zeile pro Projekt:
+#
+#   Adresse der Projektseite | feld = wert ; feld = wert
+#
+# Felder:
+#   typologie, bauaufgabe, konstruktion, material   mehrere Werte mit Komma trennen (ersetzt die automatischen Tags)
+#   jahr, ort, land, bauherr, flaeche, status, titel
+#   bauträger                                       Art der Bauherrschaft (z. B. Genossenschaft, Öffentliche Hand, Privat)
+#   ausschliessen = ja                              Projekt nicht in der Kartei zeigen
+#
+# Beispiele (ohne # davor werden sie wirksam):
+#   https://www.beispiel.ch/projekte/schulhaus-x | typologie = Bildung, Sport & Freizeit ; jahr = 2021
+#   https://www.beispiel.ch/projekte/news-y | ausschliessen = ja
+#
+# Erlaubte Tag-Namen findest du in der Seitenleiste der Kartei. Nach dem Speichern baut sich die Seite automatisch neu.

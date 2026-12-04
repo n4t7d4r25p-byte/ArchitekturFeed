@@ -42,12 +42,12 @@ MAX_DETAIL_FETCH = 6       # Detailseiten pro Büro und Lauf (für Bild/Titel)
 FEED_RECHECK_DAYS = 7      # wie oft erneut nach einem Feed gesucht wird
 FEED_PATHS = ["/feed/", "/rss", "/rss.xml", "/index.xml", "/feed.xml", "/atom.xml"]
 
+# Nur ganze Pfadteile ausschließen – sonst fliegen Projekte wie /projekte/buerogebaeude-x raus
 SKIP_PATH = re.compile(
-    r"(impressum|imprint|kontakt|contact|datenschutz|privacy|cookie|"
-    r"disclaimer|legal|agb|login|wp-admin|wp-login|/feed|/tag/|/category/|"
-    r"/author/|/page/\d|jobs?|karriere|career|stellen|newsletter|"
-    r"/team|/about|/ueber|/über|/buero|/büro|/office|/people|/profil|"
-    r"/kontakt|/info/?$|/search|\?s=|/cart|/shop)", re.I)
+    r"((^|/)(impressum|imprint|kontakt|contact|contact-us|datenschutz|privacy|privacy-policy|cookies?|"
+    r"disclaimer|legal|agb|login|wp-admin|wp-login|feed|tag|tags|category|categories|author|jobs?|"
+    r"karriere|career|careers|stellen|newsletter|team|about|about-us|ueber|ueber-uns|über|über-uns|"
+    r"buero|büro|office|people|profil|profile|search|cart|shop)(/|$)|/info/?$|/page/\d|\?s=)", re.I)
 SKIP_EXT = re.compile(r"\.(pdf|jpe?g|png|gif|webp|svg|zip|docx?|mp4|mov|ics)$", re.I)
 
 
@@ -517,6 +517,7 @@ def load_sources():
             "instagram": get("instagram").lstrip("@"),
             "instagram_feed": get("instagram_feed"),
             "hinweis": get("hinweis"),
+            "kartei": get("kartei"),
         })
     return out
 
@@ -534,7 +535,11 @@ def main():
     state = load_state()
     state.setdefault("sources", {})
     state.setdefault("items", [])
-    only = set(sys.argv[1:])  # optional: nur bestimmte Büros (slug)
+    if "--nur-seite" in sys.argv:   # nur die Website neu bauen, nichts abrufen
+        render(sources, state)
+        log("Seite neu gebaut.")
+        return
+    only = {a for a in sys.argv[1:] if not a.startswith("--")}  # optional: nur bestimmte Büros (slug)
 
     def job(src):
         st = state["sources"].setdefault(src["id"], {})
@@ -617,6 +622,9 @@ def render(sources, state):
     os.makedirs(os.path.dirname(OUT_FILE), exist_ok=True)
     with open(OUT_FILE, "w", encoding="utf-8") as f:
         f.write(tpl.replace("/*__DATA__*/null", payload))
+    # Die Seite soll nicht in Suchmaschinen auftauchen (sie zeigt Bilder fremder Büros)
+    with open(os.path.join(os.path.dirname(OUT_FILE), "robots.txt"), "w", encoding="utf-8") as f:
+        f.write("User-agent: *\nDisallow: /\n")
 
 
 if __name__ == "__main__":

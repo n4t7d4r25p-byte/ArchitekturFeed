@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
 <title>Architektur-Feed</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -101,6 +102,77 @@ img{display:block;max-width:100%}
 .tile .ph img{width:100%;height:100%;object-fit:cover}
 .tile span{font-size:14px}
 
+/* Kartei */
+.kar{display:grid;grid-template-columns:250px minmax(0,1fr);gap:0 40px;align-items:start;padding-top:22px}
+.kf{position:sticky;top:64px;max-height:calc(100vh - 78px);overflow-y:auto;font-size:14px;padding:2px 10px 24px 0;scrollbar-width:thin}
+.kf .field{display:block;margin-bottom:14px}
+.kf .field span{display:block;font-size:12px;color:var(--grey);margin-bottom:4px}
+.kf input{font:inherit;width:100%;background:var(--wash);border:0;border-radius:2px;padding:7px 10px;color:var(--ink)}
+.kf .yr{display:flex;gap:10px}
+.kf .yr .field{flex:1;min-width:0}
+.kf details{border-top:1px solid var(--line)}
+.kf summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;padding:11px 0;font-weight:500}
+.kf summary::-webkit-details-marker{display:none}
+.kf summary::after{content:"+";color:var(--grey)}
+.kf details[open] summary::after{content:"–"}
+.kf summary i{font-style:normal;font-weight:400;color:var(--blue);margin-left:6px}
+.kf ul{list-style:none;padding-bottom:10px}
+.kf li button{display:flex;gap:8px;width:100%;text-align:left;padding:3px 0;line-height:1.3}
+.kf li .v{flex:1}
+.kf li .n{color:var(--grey);font-variant-numeric:tabular-nums}
+.kf li button:hover .v{text-decoration:underline;text-underline-offset:3px}
+.kf li button[aria-pressed="true"] .v{font-weight:600}
+.kf li button[aria-pressed="true"]::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--blue);margin-top:7px}
+.kf li.zero button{color:var(--soft)}
+.kf .more{font-size:13px;color:var(--grey);border-bottom:1px solid var(--soft);margin-bottom:12px}
+.kbar{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:baseline;padding-bottom:12px;border-bottom:1px solid var(--ink);margin-bottom:24px;font-size:14px}
+.kbar .cnt{flex:1;color:var(--grey);min-width:140px}
+.kbar select{font:inherit;color:var(--ink);background:var(--paper);border:0;border-bottom:1px solid var(--soft);padding:2px 0}
+.kbar button{border-bottom:1px solid var(--soft)}
+.kbar button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue)}
+.kbar .kfb{display:none}
+.kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:30px 20px}
+.kc{position:relative}
+.kc .kimg{display:block;width:100%;aspect-ratio:4/3;background:var(--wash);overflow:hidden}
+.kc .kimg img{width:100%;height:100%;object-fit:cover}
+.kc h3{font-weight:500;font-size:15px;line-height:1.25;margin-top:9px}
+.kc h3 button{text-align:left}
+.kc h3 button:hover{text-decoration:underline;text-underline-offset:3px}
+.kc .m{font-size:13px;color:var(--grey);line-height:1.35}
+.kc .tg{font-size:12px;color:var(--grey);margin-top:3px}
+.star{position:absolute;top:6px;right:6px;width:30px;height:30px;font-size:18px;line-height:30px;text-align:center;background:color-mix(in srgb,var(--paper) 88%,transparent);border-radius:50%}
+.star[aria-pressed="true"]{color:var(--blue)}
+.kmore{margin:38px 0 6px;text-align:center}
+.kmore button{border:1px solid var(--ink);padding:10px 24px}
+.kmore button:hover{background:var(--ink);color:var(--paper)}
+.kabd{margin-top:50px;font-size:13px;color:var(--grey)}
+.kabd summary{cursor:pointer}
+.kabd table{border-collapse:collapse;margin-top:10px;width:100%;max-width:760px}
+.kabd td,.kabd th{text-align:left;padding:4px 14px 4px 0;font-weight:400;border-bottom:1px solid var(--line)}
+.kabd .warn{color:#b3261e}
+dialog.kd{border:0;padding:0;width:min(1080px,94vw);max-height:92vh;background:var(--paper);color:var(--ink);overflow:auto;margin:auto}
+dialog.kd::backdrop{background:rgba(0,0,0,.6)}
+.kd-in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.kd-pic{background:var(--wash);align-self:start}
+.kd-pic .big{width:100%;max-height:80vh;object-fit:contain}
+.kd-th{display:flex;gap:6px;padding:8px;overflow-x:auto}
+.kd-th button{flex:0 0 64px;height:48px;background:var(--paper)}
+.kd-th img{width:100%;height:100%;object-fit:cover}
+.kd-info{padding:28px 30px 30px}
+.kd-info h2{font-variation-settings:"wdth" 125;font-weight:600;font-size:27px;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;padding-right:30px}
+.kd-info .by{margin:10px 0 20px;font-size:14px}
+.kd-info .by a{border-bottom:1px solid var(--soft)}
+.kd dl{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;font-size:14px;margin-bottom:20px}
+.kd dt{color:var(--grey)}
+.kd .grp{margin-bottom:8px}
+.kd .grp b{display:block;font-weight:500;font-size:12px;color:var(--grey);margin-bottom:5px}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 11px;margin:0 6px 6px 0;font-size:13px}
+.chip:hover{border-color:var(--ink)}
+.kd p.tx{font-size:14px;color:var(--grey);margin:16px 0 20px;line-height:1.5}
+.kd .acts{display:flex;gap:20px;align-items:baseline;font-size:14px}
+.kd .acts a{border-bottom:1px solid var(--ink);font-weight:500}
+.kd .x{position:absolute;top:10px;right:12px;font-size:24px;line-height:34px;width:34px;height:34px;text-align:center;background:var(--paper);border-radius:50%;z-index:2}
+
 .empty{max-width:560px;margin:60px 0;font-size:17px;line-height:1.5}
 .empty small{display:block;color:var(--grey);font-size:14px;margin-top:10px}
 
@@ -117,6 +189,14 @@ img{display:block;max-width:100%}
   .row{grid-template-columns:1fr}
   .row .links{margin-top:4px;justify-content:flex-start}
 }
+@media (max-width:900px){
+  .kar{grid-template-columns:1fr}
+  .kf{display:none;position:static;max-height:none;padding:0 0 12px;margin-bottom:20px;border-bottom:1px solid var(--ink)}
+  .kar.fopen .kf{display:block}
+  .kbar .kfb{display:inline}
+  .kd-in{grid-template-columns:1fr}
+  .kd-info{padding:20px 18px 24px}
+}
 @media (prefers-reduced-motion:no-preference){
   .post .ph img{transition:opacity .4s}
   .post .ph img[data-loading]{opacity:0}
@@ -129,6 +209,7 @@ img{display:block;max-width:100%}
     <a class="mark" href="#">Architektur-Feed</a>
     <nav class="tabs" role="tablist">
       <button class="tab" role="tab" data-view="feed" aria-selected="true">Neu</button>
+      <button class="tab" role="tab" data-view="kartei" aria-selected="false">Kartei</button>
       <button class="tab" role="tab" data-view="bueros" aria-selected="false">Büros</button>
     </nav>
     <label class="search"><input id="q" type="search" placeholder="Suchen" aria-label="Suchen"></label>
@@ -275,17 +356,252 @@ function toggleTheme(){
 }
 try { const t = localStorage.getItem("af:theme"); if (t) document.documentElement.dataset.theme = t; } catch(e) {}
 
+/* ───────── Kartei ───────── */
+const fold = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ß/g,"ss").toLowerCase();
+let KAR = null, karP = null;
+const K = {sel:{}, von:"", bis:"", bauherr:"", fav:false, sort:"jahr", shown:60,
+           open:{typologie:1, eingriff:1, konstruktion:1}, more:{}};
+let favs = new Set();
+try { favs = new Set(JSON.parse(localStorage.getItem("af:fav") || "[]")); } catch(e) {}
+const saveFavs = () => { try { localStorage.setItem("af:fav", JSON.stringify([...favs])); } catch(e) {} };
+const $id = id => document.getElementById(id);
+
+function loadKartei(){
+  if (!karP) karP = fetch("kartei.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(j => {
+    const bn = Object.fromEntries(DATA.bueros.map(b => [b.id, b.name]));
+    j.byId = new Map();
+    for (const p of j.projekte){
+      p.bn = bn[p.buero] || p.buero;
+      p.tags.buero = [p.bn];
+      p.hay = fold([p.titel, p.text, p.ort, p.land, p.bauherr, p.bn, ...Object.values(p.tags).flat()].join(" "));
+      p.r = Math.random();
+      j.byId.set(p.id, p);
+    }
+    return KAR = j;
+  }).catch(e => { karP = null; throw e; });
+  return karP;
+}
+
+function passes(p, skip){
+  for (const [f, set] of Object.entries(K.sel)){
+    if (f === skip || !set.size) continue;
+    if (!(p.tags[f] || []).some(v => set.has(v))) return false;
+  }
+  if (K.von && !(p.jahr >= +K.von)) return false;
+  if (K.bis && !(p.jahr <= +K.bis)) return false;
+  if (K.fav && !favs.has(p.id)) return false;
+  const bh = fold(K.bauherr.trim());
+  if (bh && !fold(p.bauherr).includes(bh)) return false;
+  const q = fold($q.value.trim());
+  return !q || p.hay.includes(q);
+}
+const activeCount = () => Object.values(K.sel).reduce((n, s) => n + s.size, 0) + (K.von || K.bis ? 1 : 0) + (K.bauherr.trim() ? 1 : 0);
+
+function renderFilters(){
+  const box = $id("kfl"); if (!box) return;
+  const side = $id("kf"), top = side.scrollTop;
+  box.innerHTML = KAR.facetten.map(f => {
+    const counts = new Map();
+    for (const p of KAR.projekte){
+      if (!passes(p, f.key)) continue;
+      for (const v of (p.tags[f.key] || [])) counts.set(v, (counts.get(v) || 0) + 1);
+    }
+    const sel = K.sel[f.key] || new Set();
+    for (const v of sel) if (!counts.has(v)) counts.set(v, 0);
+    if (!counts.size) return "";
+    const entries = [...counts].sort(f.key === "jahrzehnt"
+      ? (a, b) => b[0].localeCompare(a[0])
+      : (a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "de"));
+    const limit = K.more[f.key] ? 1e9 : 10;
+    const shown = entries.filter((e, i) => i < limit || sel.has(e[0]));
+    const open = (K.open[f.key] || sel.size) ? "open" : "";
+    const toggle = entries.length > shown.length ? `<button class="more" data-more="${f.key}">Alle ${entries.length} zeigen</button>`
+      : (K.more[f.key] && entries.length > 10 ? `<button class="more" data-more="${f.key}">Weniger</button>` : "");
+    return `<details data-f="${f.key}" ${open}><summary><span>${esc(f.label)}${sel.size ? `<i>${sel.size}</i>` : ""}</span></summary><ul>${
+      shown.map(([v, n]) => `<li class="${n ? "" : "zero"}"><button data-f="${f.key}" data-v="${esc(v)}" aria-pressed="${sel.has(v)}"><span class="v">${esc(v)}</span><span class="n">${n}</span></button></li>`).join("")
+    }</ul>${toggle}</details>`;
+  }).join("");
+  side.scrollTop = top;
+}
+
+const SORTS = {
+  jahr:  (a, b) => (b.jahr || 0) - (a.jahr || 0) || a.titel.localeCompare(b.titel, "de"),
+  alt:   (a, b) => (a.jahr || 9999) - (b.jahr || 9999) || a.titel.localeCompare(b.titel, "de"),
+  titel: (a, b) => a.titel.localeCompare(b.titel, "de"),
+  buero: (a, b) => a.bn.localeCompare(b.bn, "de") || (b.jahr || 0) - (a.jahr || 0),
+  zufall:(a, b) => a.r - b.r,
+};
+
+function cardHTML(p){
+  const meta = [p.ort, p.jahr].filter(Boolean).join(", ");
+  const tg = [...(p.tags.typologie || []).slice(0, 2), ...(p.tags.konstruktion || []).slice(0, 1)].join(", ");
+  const on = favs.has(p.id);
+  return `<article class="kc">
+    <button class="kimg" data-open="${p.id}" aria-label="${esc(p.titel)} öffnen">${p.bild ? `<img src="${esc(p.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}</button>
+    <button class="star" data-star="${p.id}" aria-pressed="${on}" aria-label="Merken">${on ? "★" : "☆"}</button>
+    <h3><button data-open="${p.id}">${esc(p.titel)}</button></h3>
+    <div class="m">${esc(p.bn)}</div>
+    ${meta ? `<div class="m">${esc(meta)}</div>` : ""}
+    ${tg ? `<div class="tg">${esc(tg)}</div>` : ""}
+  </article>`;
+}
+
+function renderResults(){
+  const list = KAR.projekte.filter(p => passes(p)).sort(SORTS[K.sort]);
+  $id("kcount").textContent = `${list.length} von ${KAR.projekte.length} Projekten`;
+  $id("kgrid").innerHTML = list.length ? list.slice(0, K.shown).map(cardHTML).join("")
+    : `<div class="empty" style="grid-column:1/-1">Kein Projekt passt zu diesen Filtern.<small>Nimm einen Filter heraus oder setze alle zurück.</small></div>`;
+  $id("kmore").innerHTML = list.length > K.shown
+    ? `<button id="kmorebtn">Weitere ${Math.min(60, list.length - K.shown)} anzeigen</button>` : "";
+  const n = activeCount();
+  $id("kfb").textContent = n ? `Filter (${n})` : "Filter";
+  $id("kreset").hidden = !(n || K.fav || $q.value.trim());
+  $id("kfav").textContent = `Gemerkt (${favs.size})`;
+  $id("kfav").setAttribute("aria-pressed", K.fav);
+}
+function kUpdate(){ renderFilters(); renderResults(); }
+
+function updateStars(){
+  document.querySelectorAll("[data-star]").forEach(b => {
+    const on = favs.has(b.dataset.star);
+    b.setAttribute("aria-pressed", on);
+    b.textContent = on ? "★" : "☆";
+  });
+  if ($id("kfav")) $id("kfav").textContent = `Gemerkt (${favs.size})`;
+}
+function toggleFav(id){
+  favs.has(id) ? favs.delete(id) : favs.add(id);
+  saveFavs();
+  K.fav && $id("kgrid") ? renderResults() : updateStars();
+  updateStars();
+}
+
+function dialogEl(){
+  let d = $id("kd");
+  if (d) return d;
+  d = document.createElement("dialog");
+  d.id = "kd"; d.className = "kd";
+  document.body.appendChild(d);
+  d.addEventListener("click", e => {
+    if (e.target === d || e.target.closest("[data-close]")) return d.close();
+    const th = e.target.closest("[data-img]");
+    if (th) { $id("kdbig").src = th.dataset.img; return; }
+    const ds = e.target.closest("[data-dstar]");
+    if (ds) {
+      toggleFav(ds.dataset.dstar);
+      const on = favs.has(ds.dataset.dstar);
+      ds.textContent = (on ? "★" : "☆") + " Merken";
+      ds.setAttribute("aria-pressed", on);
+      return;
+    }
+    const chip = e.target.closest("[data-chip]");
+    if (chip) {
+      K.sel[chip.dataset.chip] = new Set([chip.dataset.v]);
+      K.shown = 60; d.close();
+      if (location.hash !== "#kartei") location.hash = "kartei"; else kUpdate();
+    }
+    if (e.target.closest("a[href^='#']")) d.close();
+  });
+  return d;
+}
+
+function openProject(id){
+  const p = KAR.byId.get(id); if (!p) return;
+  const labels = Object.fromEntries(KAR.facetten.map(f => [f.key, f.label]));
+  const pics = [p.bild, ...(p.bilder || [])].filter(Boolean);
+  const row = (k, v) => v ? `<dt>${k}</dt><dd>${esc(v)}</dd>` : "";
+  const grp = k => (p.tags[k] || []).length
+    ? `<div class="grp"><b>${labels[k]}</b>${p.tags[k].map(v => `<button class="chip" data-chip="${k}" data-v="${esc(v)}">${esc(v)}</button>`).join("")}</div>` : "";
+  const on = favs.has(p.id);
+  const d = dialogEl();
+  d.innerHTML = `<button class="x" data-close aria-label="Schließen">×</button><div class="kd-in">
+    <div class="kd-pic">${pics.length ? `<img class="big" id="kdbig" src="${esc(pics[0])}" alt="${esc(p.titel)}" referrerpolicy="no-referrer">` : ""}
+      ${pics.length > 1 ? `<div class="kd-th">${pics.map(u => `<button data-img="${esc(u)}"><img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></button>`).join("")}</div>` : ""}</div>
+    <div class="kd-info"><h2>${esc(p.titel)}</h2>
+      <div class="by"><a href="#buero/${esc(p.buero)}">${esc(p.bn)}</a></div>
+      <dl>${row("Jahr", p.jahr)}${row("Ort", [p.ort, p.land].filter(Boolean).join(", "))}${row("Bauherrschaft", p.bauherr)}${row("Fläche", p.flaeche)}${row("Status", p.status)}</dl>
+      ${["typologie","eingriff","konstruktion","material","traeger"].map(grp).join("")}
+      ${p.text ? `<p class="tx">${esc(p.text)}</p>` : ""}
+      <div class="acts"><a href="${esc(p.url)}" target="_blank" rel="noopener">Zur Projektseite</a>
+        <button data-dstar="${p.id}" aria-pressed="${on}">${on ? "★" : "☆"} Merken</button></div>
+    </div></div>`;
+  d.showModal();
+}
+
+function abdeckungHTML(){
+  const rows = Object.entries(KAR.stats || {}).map(([id, s]) => ({id, s, name: byId[id]?.name || id}))
+    .sort((a, b) => a.name.localeCompare(b.name, "de"));
+  return `<details class="kabd"><summary>Abdeckung pro Büro</summary><table>
+    <tr><th>Büro</th><th>In der Kartei</th><th>Gefunden</th><th>Mit Jahr</th><th>Mit Ort</th><th>Mit Typologie</th></tr>
+    ${rows.map(({s, name}) => `<tr class="${!s.geladen || s.fehler.length ? "warn" : ""}"><td>${esc(name)}</td><td>${s.geladen}</td><td>${s.gefunden}${s.offen ? ` (noch ${s.offen} offen)` : ""}</td><td>${s.geladen ? s.jahr + " %" : ""}</td><td>${s.geladen ? s.ort + " %" : ""}</td><td>${s.geladen ? s.typologie + " %" : ""}</td></tr>`).join("")}
+  </table></details>`;
+}
+
+function viewKartei(){
+  $app.innerHTML = `<div class="kar" id="kar">
+    <aside class="kf" id="kf" aria-label="Filter">
+      <label class="field"><span>Bauherrschaft</span><input id="kbh" type="text" placeholder="z. B. Genossenschaft" value="${esc(K.bauherr)}"></label>
+      <div class="yr"><label class="field"><span>Jahr von</span><input id="kvon" type="number" min="1900" max="2035" value="${esc(K.von)}"></label>
+        <label class="field"><span>bis</span><input id="kbis" type="number" min="1900" max="2035" value="${esc(K.bis)}"></label></div>
+      <div id="kfl"></div>
+    </aside>
+    <section>
+      <div class="kbar"><span class="cnt" id="kcount">Kartei wird geladen …</span>
+        <button class="kfb" id="kfb">Filter</button>
+        <select id="ksort" aria-label="Sortierung">
+          ${[["jahr","Jahr, neueste zuerst"],["alt","Jahr, älteste zuerst"],["titel","Titel A–Z"],["buero","Büro A–Z"],["zufall","Zufällig"]].map(([v, l]) => `<option value="${v}" ${K.sort === v ? "selected" : ""}>${l}</option>`).join("")}
+        </select>
+        <button id="kfav" aria-pressed="${K.fav}">Gemerkt (${favs.size})</button>
+        <button id="kreset" hidden>Zurücksetzen</button></div>
+      <div class="kgrid" id="kgrid"></div><div class="kmore" id="kmore"></div><div id="kabd"></div>
+    </section></div>` + foot();
+
+  const upd = () => { K.shown = 60; KAR && kUpdate(); };
+  $id("kbh").oninput = e => { K.bauherr = e.target.value; upd(); };
+  $id("kvon").oninput = e => { K.von = e.target.value; upd(); };
+  $id("kbis").oninput = e => { K.bis = e.target.value; upd(); };
+  $id("ksort").onchange = e => { K.sort = e.target.value; KAR && renderResults(); };
+  $id("kfav").onclick = () => { K.fav = !K.fav; upd(); };
+  $id("kfb").onclick = () => $id("kar").classList.toggle("fopen");
+  $id("kreset").onclick = () => {
+    K.sel = {}; K.von = K.bis = K.bauherr = ""; K.fav = false; $q.value = "";
+    $id("kbh").value = $id("kvon").value = $id("kbis").value = ""; upd();
+  };
+  $id("kf").addEventListener("click", e => {
+    const b = e.target.closest("button[data-v]");
+    if (b) { const s = (K.sel[b.dataset.f] ||= new Set()); s.has(b.dataset.v) ? s.delete(b.dataset.v) : s.add(b.dataset.v); return upd(); }
+    const m = e.target.closest("button[data-more]");
+    if (m) { K.more[m.dataset.more] = !K.more[m.dataset.more]; renderFilters(); }
+  });
+  $id("kfl").addEventListener("toggle", e => { if (e.target.dataset?.f) K.open[e.target.dataset.f] = e.target.open ? 1 : 0; }, true);
+  $id("kgrid").addEventListener("click", e => {
+    const o = e.target.closest("[data-open]"); if (o) return openProject(o.dataset.open);
+    const s = e.target.closest("[data-star]"); if (s) toggleFav(s.dataset.star);
+  });
+  $id("kmore").addEventListener("click", e => { if (e.target.closest("#kmorebtn")) { K.shown += 60; renderResults(); } });
+
+  loadKartei().then(() => { $id("kabd") && ($id("kabd").innerHTML = abdeckungHTML()); kUpdate(); }).catch(() => {
+    if (!$id("kgrid")) return;
+    $id("kcount").textContent = "";
+    $id("kgrid").innerHTML = `<div class="empty" style="grid-column:1/-1">Die Kartei ist noch leer.<small>Sie füllt sich, sobald unter „Actions“ der Ablauf „Kartei aktualisieren“ gelaufen ist. Beim ersten Mal werden pro Büro bis zu 120 Projekte geladen; weitere folgen bei jedem Durchlauf.</small></div>`;
+  });
+}
+
 let view = "feed";
 function route(){
   const h = location.hash.slice(1);
   if (h.startsWith("buero/")) { setTabs(null); return viewBuero(decodeURIComponent(h.slice(6))); }
-  view = h === "bueros" ? "bueros" : "feed";
+  view = h === "bueros" ? "bueros" : h === "kartei" ? "kartei" : "feed";
   setTabs(view);
-  view === "bueros" ? viewBueros() : viewFeed();
+  ({feed: viewFeed, bueros: viewBueros, kartei: viewKartei})[view]();
 }
 function setTabs(v){ document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", t.dataset.view === v)); }
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => { location.hash = t.dataset.view === "feed" ? "" : t.dataset.view; if (t.dataset.view === "feed") route(); });
-$q.addEventListener("input", () => { if (location.hash.startsWith("#buero/")) location.hash = view === "bueros" ? "bueros" : ""; else route(); });
+$q.addEventListener("input", () => {
+  if (location.hash.startsWith("#buero/")) location.hash = view === "bueros" ? "bueros" : view === "kartei" ? "kartei" : "";
+  else if (view === "kartei") { if (KAR) { K.shown = 60; kUpdate(); } }
+  else route();
+});
 window.addEventListener("hashchange", route);
 route();
 </script>
