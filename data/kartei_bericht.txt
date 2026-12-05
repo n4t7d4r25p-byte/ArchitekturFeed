@@ -1,5 +1,5 @@
-Kartei-Bericht 2026-12-05T02:43:50+00:00
-2413 Projekte in 37 Büros
+Kartei-Bericht 2026-12-05T08:35:16+00:00
+2414 Projekte in 37 Büros
 
 Büro                               gefunden geladen offen  Bild  Jahr   Ort Bauh.  Typ.  Fehler
 Hild und K                              305     297     0   92%   16%   31%    0%   60%  
@@ -25,7 +25,7 @@ Pool Architekten                        487     374     0  100%    4%   64%   65
 Buchner Bründler                        121      90     0  100%   67%   81%   59%  100%  
 Thomas K. Keller Architekten              0       0     0    0%    0%    0%    0%    0%  
 JDVIV                                     0       0     0    0%    0%    0%    0%    0%  /projects/: HTTPError
-Esch Sintzel                             51       0     0    0%    0%    0%    0%    0%  
+Esch Sintzel                              0       0     0    0%    0%    0%    0%    0%  /de/auswahl/: URLError
 Clauss Kahl Merz                          2       0     0    0%    0%    0%    0%    0%  
 Rapp+Rapp                                 0       0     0    0%    0%    0%    0%    0%  /: URLError
 Monadnock                                69      69     0  100%    1%   94%   99%   57%  
@@ -43,7 +43,7 @@ Barozzi Veiga                            74      68     0    0%    0%   46%    0
 Abraha Achermann                          4       4     0  100%    0%    0%    0%  100%  
 V+                                       11      10     0  100%    0%  100%    0%  100%  
 AWWSCZ                                   22      22     0  100%    0%    0%    5%   64%  
-Assemble                                107      99     0    1%    0%    3%    1%   83%  
+Assemble                                108     100     0    1%    0%    3%    1%   83%  
 Hütten & Paläste                         54      54     0  100%   22%   39%   96%   74%  
 Kim Nalleweg                              0       0     0    0%    0%    0%    0%    0%  
 Tim Peeters                              55       0     0    0%    0%    0%    0%    0%  
