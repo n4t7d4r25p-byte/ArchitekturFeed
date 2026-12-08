@@ -1,9 +1,9 @@
-Kartei-Bericht 2026-12-08T02:42:16+00:00
+Kartei-Bericht 2026-12-08T08:50:09+00:00
 2414 Projekte in 37 Büros
 
 Büro                               gefunden geladen offen  Bild  Jahr   Ort Bauh.  Typ.  Fehler
 Hild und K                              305     297     0   92%   16%   31%    0%   60%  
-Baumschlager Eberle                      88       1     0  100%    0%    0%    0%  100%  
+Baumschlager Eberle                      90       1     0  100%    0%    0%    0%  100%  
 EMI Architekt*innen                     223     223     0  100%    0%   13%   69%   70%  
 Lacol                                    53      52     0  100%    0%    6%   65%   27%  
 Barkow Leibinger                          0       0     0    0%    0%    0%    0%    0%  
@@ -25,7 +25,7 @@ Pool Architekten                        487     374     0  100%    4%   64%   65
 Buchner Bründler                        121      90     0  100%   67%   81%   59%  100%  
 Thomas K. Keller Architekten              0       0     0    0%    0%    0%    0%    0%  
 JDVIV                                     0       0     0    0%    0%    0%    0%    0%  /projects/: HTTPError
-Esch Sintzel                              0       0     0    0%    0%    0%    0%    0%  /de/auswahl/: URLError
+Esch Sintzel                             51       0     0    0%    0%    0%    0%    0%  
 Clauss Kahl Merz                          2       0     0    0%    0%    0%    0%    0%  
 Rapp+Rapp                                 0       0     0    0%    0%    0%    0%    0%  /: URLError
 Monadnock                                69      69     0  100%    1%   94%   99%   57%  
