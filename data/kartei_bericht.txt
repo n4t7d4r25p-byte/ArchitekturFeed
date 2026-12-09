@@ -1,4 +1,4 @@
-Kartei-Bericht 2026-12-09T02:49:04+00:00
+Kartei-Bericht 2026-12-09T09:38:53+00:00
 2414 Projekte in 37 Büros
 
 Büro                               gefunden geladen offen  Bild  Jahr   Ort Bauh.  Typ.  Fehler
@@ -45,7 +45,7 @@ V+                                       11      10     0  100%    0%  100%    0
 AWWSCZ                                   22      22     0  100%    0%    0%    5%   64%  
 Assemble                                108     100     0    1%    0%    3%    1%   83%  
 Hütten & Paläste                         54      54     0  100%   22%   39%   96%   74%  
-Kim Nalleweg                              0       0     0    0%    0%    0%    0%    0%  
+Kim Nalleweg                              0       0     0    0%    0%    0%    0%    0%  /: HTTPError
 Tim Peeters                              55       0     0    0%    0%    0%    0%    0%  
 Rapin Saiz                                5       5     0  100%    0%   20%    0%   80%  
 Bovenbouw                                49      49     0  100%   84%   86%   59%   90%  
