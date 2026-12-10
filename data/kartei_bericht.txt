@@ -1,5 +1,5 @@
-Kartei-Bericht 2026-12-10T03:22:06+00:00
-2414 Projekte in 37 Büros
+Kartei-Bericht 2026-12-10T09:44:37+00:00
+2415 Projekte in 37 Büros
 
 Büro                               gefunden geladen offen  Bild  Jahr   Ort Bauh.  Typ.  Fehler
 Hild und K                              305     297     0   92%   16%   31%    0%   60%  
@@ -17,7 +17,7 @@ Rustler Schriever                        21      19     0    0%    0%    0%    0
 Brandlhuber+                              0       0     0    0%    0%    0%    0%    0%  /: URLError
 Déchelette Architecture                  21      21     0  100%  100%  100%   95%  100%  
 opus Architekten                          0       0     0    0%    0%    0%    0%    0%  
-Max Dudler                              189     185     0  100%    0%   98%   93%   90%  
+Max Dudler                              189     186     0  100%    0%   98%   93%   90%  
 Lacaton & Vassal                        245       0     0    0%    0%    0%    0%    0%  
 Florian Nagler Architekten                8       8     0  100%    0%   12%    0%  100%  
 Lütjens Padmanabhan                      10      10     0  100%    0%   90%   90%   80%  
