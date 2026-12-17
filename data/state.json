@@ -614,13 +614,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:24+00:00",
+   "feed_checked": "2026-12-17T21:51:48+00:00",
    "feed_url": "https://www.hildundk.de/feed/",
    "fp:https://www.hildundk.de/archiv": "1489dcfd2645c2b94b4d5860b295788727febc51",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:27+00:00",
-   "last_ok": "2026-12-17T18:59:27+00:00"
+   "last_run": "2026-12-17T21:51:51+00:00",
+   "last_ok": "2026-12-17T21:51:51+00:00"
   },
   "baumschlager-eberle": {
    "seen": {
@@ -1016,13 +1016,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:24+00:00",
+   "feed_checked": "2026-12-17T21:51:48+00:00",
    "feed_url": null,
    "fp:https://baumschlager-eberle.com/werk/projekte": "f1d28a9f270f866c6fbbbfa225161767b393c60d",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:24+00:00",
-   "last_ok": "2026-12-17T18:59:24+00:00"
+   "last_run": "2026-12-17T21:51:53+00:00",
+   "last_ok": "2026-12-17T21:51:53+00:00"
   },
   "emi-architekt-innen": {
    "seen": {
@@ -1460,13 +1460,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:24+00:00",
+   "feed_checked": "2026-12-17T21:51:48+00:00",
    "feed_url": null,
    "fp:https://www.emi-architekten.ch/projekte": "0663e5bcb4f67787912c66578db9c79a2d5858a4",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:25+00:00",
-   "last_ok": "2026-12-17T18:59:25+00:00"
+   "last_run": "2026-12-17T21:51:54+00:00",
+   "last_ok": "2026-12-17T21:51:54+00:00"
   },
   "lacol": {
    "seen": {
@@ -1657,24 +1657,24 @@
      "img": "https://lacol.coop/img/Popup%20Lleialtat.webp"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:24+00:00",
+   "feed_checked": "2026-12-17T21:51:48+00:00",
    "feed_url": "https://lacol.coop/index.xml",
    "fp:https://lacol.coop/projectes": "8c3f14a6ab28c0868fbd3034e2b4fbfe9393dbb8",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:25+00:00",
-   "last_ok": "2026-12-17T18:59:25+00:00"
+   "last_run": "2026-12-17T21:52:16+00:00",
+   "last_ok": "2026-12-17T21:52:16+00:00"
   },
   "barkow-leibinger": {
    "seen": {},
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:24+00:00",
+   "feed_checked": "2026-12-17T21:51:48+00:00",
    "feed_url": null,
    "fp:https://barkowleibinger.com/en/projects": "5037bc54702c4f6b0fd8aa5fc75e18aecc86a073",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-17T18:59:24+00:00",
-   "last_ok": "2026-12-17T18:59:24+00:00"
+   "last_run": "2026-12-17T21:51:51+00:00",
+   "last_ok": "2026-12-17T21:51:51+00:00"
   },
   "schmid-schaerer": {
    "seen": {
@@ -2061,25 +2061,25 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:24+00:00",
+   "feed_checked": "2026-12-17T21:51:48+00:00",
    "feed_url": null,
    "fp:https://www.schmidschaerer.ch/news": "e3581ced7296975d7d238438a2a7cd65ad58390b",
    "fp:https://www.schmidschaerer.ch/arbeiten": "c63142abb7998b819ccf4a120d942eda12b73470",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:27+00:00",
-   "last_ok": "2026-12-17T18:59:27+00:00"
+   "last_run": "2026-12-17T21:51:55+00:00",
+   "last_ok": "2026-12-17T21:51:55+00:00"
   },
   "studio-lauka": {
    "seen": {},
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:23+00:00",
+   "feed_checked": "2026-12-17T21:51:47+00:00",
    "feed_url": null,
    "fp:https://lauka.co/": "ab2b5d64dd850f915059009eac83a5d6cabe8a31",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-17T18:59:23+00:00",
-   "last_ok": "2026-12-17T18:59:23+00:00"
+   "last_run": "2026-12-17T21:51:49+00:00",
+   "last_ok": "2026-12-17T21:51:49+00:00"
   },
   "von-m": {
    "seen": {
@@ -2487,24 +2487,24 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:25+00:00",
+   "feed_checked": "2026-12-17T21:51:49+00:00",
    "feed_url": "https://vonm.de/feed/",
    "fp:https://vonm.de/aktuell": "1f2dd1ef16e8b6331e6dde3724c45eeef85f34f0",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:27+00:00",
-   "last_ok": "2026-12-17T18:59:27+00:00"
+   "last_run": "2026-12-17T21:51:53+00:00",
+   "last_ok": "2026-12-17T21:51:53+00:00"
   },
   "luis-barragan": {
    "seen": {},
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:26+00:00",
+   "feed_checked": "2026-12-17T21:51:49+00:00",
    "feed_url": null,
    "fp:https://www.barragan-foundation.org/foundation/activities": "e828eea8644ed196e051d67a85884cbf1043c1fd",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-17T18:59:24+00:00",
-   "last_ok": "2026-12-17T18:59:24+00:00"
+   "last_run": "2026-12-17T21:51:52+00:00",
+   "last_ok": "2026-12-17T21:51:52+00:00"
   },
   "ppag": {
    "seen": {
@@ -2805,26 +2805,26 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:31+00:00",
+   "feed_checked": "2026-12-17T21:51:56+00:00",
    "feed_url": "https://www.ppag.at/de/feed/",
    "fp:https://www.ppag.at/newsroll": "ff0687ece90152ed2123a494149cbf5d81bcdab5",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:27+00:00",
-   "last_ok": "2026-12-17T18:59:27+00:00"
+   "last_run": "2026-12-17T21:51:58+00:00",
+   "last_ok": "2026-12-17T21:51:58+00:00"
   },
   "bel-sozietaet-fuer-architektur": {
    "seen": {
     "https://bel.cx/hallo-welt": "2026-12-03T19:26:17+00:00"
    },
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:29+00:00",
-   "feed_url": "https://bel.cx/feed/",
-   "fp:https://bel.cx/projects": "ebb73014110e2c179de5f18a2a01904ab7eef438",
+   "feed_checked": "2026-12-17T21:51:53+00:00",
+   "feed_url": null,
+   "fp:https://bel.cx/projects": "2bf66ac8c0f7299508388db0095fafaa03ef5eec",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-17T18:59:27+00:00",
-   "last_ok": "2026-12-17T18:59:27+00:00"
+   "last_run": "2026-12-17T21:52:03+00:00",
+   "last_ok": "2026-12-17T21:52:03+00:00"
   },
   "rustler-schriever": {
    "seen": {
@@ -2958,23 +2958,24 @@
      "img": "https://www.rustlerschriever.com/images/blank.gif?crc=4208392903"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:30+00:00",
+   "feed_checked": "2026-12-17T21:51:53+00:00",
    "feed_url": null,
    "fp:https://www.rustlerschriever.com/": "2fb95bffeb4abbc785d3c01044dabb2b27969ad4",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:26+00:00",
-   "last_ok": "2026-12-17T18:59:26+00:00"
+   "last_run": "2026-12-17T21:51:56+00:00",
+   "last_ok": "2026-12-17T21:51:56+00:00"
   },
   "brandlhuber": {
    "seen": {},
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:29+00:00",
+   "feed_checked": "2026-12-17T21:51:53+00:00",
    "feed_url": null,
    "errors": [
+    "Startseite: URLError",
     "/: URLError"
    ],
-   "last_run": "2026-12-17T18:59:25+00:00"
+   "last_run": "2026-12-17T21:51:54+00:00"
   },
   "dechelette-architecture": {
    "seen": {
@@ -3107,24 +3108,24 @@
      "img": "https://www.dechelette-architecture.com/media/pages/projets/gratte-ciel-villeurbanne/6b1048f5d8-1770212702/01a-pers_emile-zola-500x500-q70.webp"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:29+00:00",
+   "feed_checked": "2026-12-17T21:51:54+00:00",
    "feed_url": null,
-   "fp:https://www.dechelette-architecture.com/": "a29f90bf1517b8532cf7d5f66d97665f553f73ff",
+   "fp:https://www.dechelette-architecture.com/": "e54f134bc0578378d4bdacd85df03f6ddb5b7306",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:26+00:00",
-   "last_ok": "2026-12-17T18:59:26+00:00"
+   "last_run": "2026-12-17T21:51:57+00:00",
+   "last_ok": "2026-12-17T21:51:57+00:00"
   },
   "opus-architekten": {
    "seen": {},
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:29+00:00",
+   "feed_checked": "2026-12-17T21:51:54+00:00",
    "feed_url": null,
    "fp:http://www.opus-architekten.de/start": "e9b5f36bef7e5685c9e48fca520dc675a0e616c2",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-17T18:59:25+00:00",
-   "last_ok": "2026-12-17T18:59:25+00:00"
+   "last_run": "2026-12-17T21:51:56+00:00",
+   "last_ok": "2026-12-17T21:51:56+00:00"
   },
   "max-dudler": {
    "seen": {
@@ -3241,13 +3242,13 @@
      "img": "https://www.maxdudler.de/media/max_dudler_-_haus_der_frankfurter_jugendkirchenmusik-naturstein-sandstein-fassade-teaser.jpg"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:31+00:00",
+   "feed_checked": "2026-12-17T21:51:55+00:00",
    "feed_url": null,
    "fp:https://www.maxdudler.de/en/projects": "7c0e78353a2e270796f4e5417bf84d2dcd1ecb6f",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:27+00:00",
-   "last_ok": "2026-12-17T18:59:27+00:00"
+   "last_run": "2026-12-17T21:51:59+00:00",
+   "last_ok": "2026-12-17T21:51:59+00:00"
   },
   "lacaton-vassal": {
    "seen": {
@@ -3801,13 +3802,13 @@
      "img": "https://www.lacatonvassal.com/data/images/icon/20161121-104111-z578.jpg"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:31+00:00",
+   "feed_checked": "2026-12-17T21:51:55+00:00",
    "feed_url": null,
    "fp:https://www.lacatonvassal.com/": "59fed8439057e7f10570b697e0c03cf7bc6f9fb1",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:27+00:00",
-   "last_ok": "2026-12-17T18:59:27+00:00"
+   "last_run": "2026-12-17T21:52:01+00:00",
+   "last_ok": "2026-12-17T21:52:01+00:00"
   },
   "florian-nagler-architekten": {
    "seen": {
@@ -3868,20 +3869,20 @@
      "img": "https://www.nagler-architekten.de/fileadmin/_processed_/0/5/csm_Dante_2_Titelbild_68a91a1f8c.jpg"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:33+00:00",
+   "feed_checked": "2026-12-17T21:51:57+00:00",
    "feed_url": null,
    "fp:https://www.nagler-architekten.de/": "989fb02a6c5594450d3f36fbffeb309a037968ec",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:27+00:00",
-   "last_ok": "2026-12-17T18:59:27+00:00"
+   "last_run": "2026-12-17T21:52:01+00:00",
+   "last_ok": "2026-12-17T21:52:01+00:00"
   },
   "moehring": {
    "seen": {},
    "projects": [],
    "errors": [],
-   "last_run": "2026-12-17T18:59:27+00:00",
-   "last_ok": "2026-12-17T18:59:27+00:00"
+   "last_run": "2026-12-17T21:51:56+00:00",
+   "last_ok": "2026-12-17T21:51:56+00:00"
   },
   "luetjens-padmanabhan": {
    "seen": {
@@ -4032,13 +4033,13 @@
      "img": "https://www.luetjens-padmanabhan.ch/media/pages/projects/binningen-ii/25e6d71245-1738106706/lp_bin_-wm-_1200p_04.jpg "
     }
    ],
-   "feed_checked": "2026-12-10T19:46:32+00:00",
+   "feed_checked": "2026-12-17T21:51:57+00:00",
    "feed_url": null,
    "fp:https://www.luetjens-padmanabhan.ch/": "a657227b9fb63ed536d49770a8238c096ec5e1ce",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:28+00:00",
-   "last_ok": "2026-12-17T18:59:28+00:00"
+   "last_run": "2026-12-17T21:52:00+00:00",
+   "last_ok": "2026-12-17T21:52:00+00:00"
   },
   "pool-architekten": {
    "seen": {
@@ -4756,13 +4757,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:33+00:00",
+   "feed_checked": "2026-12-17T21:51:58+00:00",
    "feed_url": null,
    "fp:https://www.poolarch.ch/": "4f62f41ea6276eff3c44556ba67c715616b201b3",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:28+00:00",
-   "last_ok": "2026-12-17T18:59:28+00:00"
+   "last_run": "2026-12-17T21:52:00+00:00",
+   "last_ok": "2026-12-17T21:52:00+00:00"
   },
   "buchner-bruendler": {
    "seen": {
@@ -5195,24 +5196,24 @@
      "img": "https://bbarc.ch/imager/bbarcimages/SelectedImages/2435/060_01_Volta-Zentrum_Ruedi_Walti_43_web_5907f0794e6c33479b1befcc85c45508.jpg"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:37+00:00",
+   "feed_checked": "2026-12-17T21:52:02+00:00",
    "feed_url": null,
    "fp:https://bbarc.ch/": "a1a8d74b38eb6b7fde2c653b874c3a5ec245d87a",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:30+00:00",
-   "last_ok": "2026-12-17T18:59:30+00:00"
+   "last_run": "2026-12-17T21:52:09+00:00",
+   "last_ok": "2026-12-17T21:52:09+00:00"
   },
   "thomas-k-keller-architekten": {
    "seen": {},
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:35+00:00",
+   "feed_checked": "2026-12-17T21:52:00+00:00",
    "feed_url": null,
    "fp:https://www.thomas-k-keller.com/": "71664941aa0347719c9db331c624d8e5cdc0940d",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-17T18:59:28+00:00",
-   "last_ok": "2026-12-17T18:59:28+00:00"
+   "last_run": "2026-12-17T21:52:05+00:00",
+   "last_ok": "2026-12-17T21:52:05+00:00"
   },
   "jdviv": {
    "seen": {
@@ -5223,21 +5224,21 @@
     "https://architectenjdviv.com/verveeling": "2026-12-03T19:26:25+00:00"
    },
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:36+00:00",
+   "feed_checked": "2026-12-17T21:52:00+00:00",
    "feed_url": "https://architectenjdviv.com/feed/",
    "errors": [
     "/projects/: HTTPError"
    ],
-   "last_run": "2026-12-17T18:59:28+00:00"
+   "last_run": "2026-12-17T21:52:02+00:00"
   },
   "john-hejduk": {
    "seen": {},
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:36+00:00",
+   "feed_checked": "2026-12-17T21:52:01+00:00",
    "feed_url": null,
    "errors": [],
-   "last_run": "2026-12-17T18:59:27+00:00",
-   "last_ok": "2026-12-17T18:59:27+00:00"
+   "last_run": "2026-12-17T21:52:05+00:00",
+   "last_ok": "2026-12-17T21:52:05+00:00"
   },
   "esch-sintzel": {
    "seen": {
@@ -5550,15 +5551,13 @@
      "img": "https://www.eschsintzel.ch/assets/components/phpthumbof/cache/esch-sintzel-staehlimatt-19.99da1d6f61ca4bc6cb6c76dec9bd61832.jpg"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:37+00:00",
+   "feed_checked": "2026-12-17T21:52:02+00:00",
    "feed_url": null,
-   "fp:https://www.eschsintzel.ch/de/auswahl": "329ec5794b9c795176153c03156b16d06e9ed4f8",
-   "mode": "page",
-   "errors": [
-    "/de/auswahl/: URLError"
-   ],
-   "last_run": "2026-12-17T18:59:53+00:00",
-   "last_ok": "2026-12-17T15:53:35+00:00"
+   "fp:https://www.eschsintzel.ch/de/auswahl": "a2b1e80e3db6056f4cd89a350c9a837cf021638f",
+   "mode": "links",
+   "errors": [],
+   "last_run": "2026-12-17T21:52:05+00:00",
+   "last_ok": "2026-12-17T21:52:05+00:00"
   },
   "clauss-kahl-merz": {
    "seen": {
@@ -5577,23 +5576,24 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:37+00:00",
+   "feed_checked": "2026-12-17T21:52:02+00:00",
    "feed_url": null,
    "fp:https://ckma.ch/": "bbe23a30fee762ac28902dd896c13cfd170a78f0",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:28+00:00",
-   "last_ok": "2026-12-17T18:59:28+00:00"
+   "last_run": "2026-12-17T21:52:06+00:00",
+   "last_ok": "2026-12-17T21:52:06+00:00"
   },
   "rapp-rapp": {
    "seen": {},
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:37+00:00",
+   "feed_checked": "2026-12-17T21:52:02+00:00",
    "feed_url": null,
    "errors": [
+    "Startseite: URLError",
     "/: URLError"
    ],
-   "last_run": "2026-12-17T18:59:28+00:00"
+   "last_run": "2026-12-17T21:52:04+00:00"
   },
   "monadnock": {
    "seen": {
@@ -5610,13 +5610,13 @@
     "https://monadnock.nl/vacature-junior-architect-17-12-2026": "2026-12-17T13:12:55+00:00"
    },
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:39+00:00",
+   "feed_checked": "2026-12-17T21:52:05+00:00",
    "feed_url": "https://monadnock.nl/feed/",
    "fp:https://monadnock.nl/recent": "981e7030b852961c4352c19ad1862a6828bee7d2",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-17T18:59:31+00:00",
-   "last_ok": "2026-12-17T18:59:31+00:00"
+   "last_run": "2026-12-17T21:52:09+00:00",
+   "last_ok": "2026-12-17T21:52:09+00:00"
   },
   "bergmeisterwolf": {
    "seen": {
@@ -5689,23 +5689,23 @@
      "img": "https://bergmeisterwolf.it/wp-content/uploads/2017/04/01.jpg"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:41+00:00",
+   "feed_checked": "2026-12-17T21:52:06+00:00",
    "feed_url": null,
    "fp:https://www.bergmeisterwolf.it/": "d3e6c29dbb62d4df692e28e2789f93dde18bba3c",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:30+00:00",
-   "last_ok": "2026-12-17T18:59:30+00:00"
+   "last_run": "2026-12-17T21:52:16+00:00",
+   "last_ok": "2026-12-17T21:52:16+00:00"
   },
   "wallimann-reichen": {
    "seen": {},
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:41+00:00",
+   "feed_checked": "2026-12-17T21:52:05+00:00",
    "feed_url": null,
    "errors": [
     "/projekte/: HTTPError"
    ],
-   "last_run": "2026-12-17T18:59:29+00:00"
+   "last_run": "2026-12-17T21:52:09+00:00"
   },
   "svnm": {
    "seen": {
@@ -5905,13 +5905,13 @@
      "img": "https://freight.cargo.site/t/original/i/c6596f13cafbdd588c89b1e0b547c10697b861f891ce60d11c206567da97817e/201012_svnm_RiedBrig.jpg"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:40+00:00",
+   "feed_checked": "2026-12-17T21:52:05+00:00",
    "feed_url": "https://svnm.eu/rss",
    "fp:https://svnm.eu/News": "6fefe93bb8a424d5ea868421984e7757743f77ca",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:29+00:00",
-   "last_ok": "2026-12-17T18:59:29+00:00"
+   "last_run": "2026-12-17T21:52:06+00:00",
+   "last_ok": "2026-12-17T21:52:06+00:00"
   },
   "loeliger-strub": {
    "seen": {
@@ -6339,15 +6339,15 @@
      "img": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_585,h_504/https://loeligerstrub.ch/wp-content/uploads/1702_A-Porta_600-585x504.jpg"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:41+00:00",
+   "feed_checked": "2026-12-17T21:52:06+00:00",
    "feed_url": null,
    "fp:https://loeligerstrub.ch/projekte-gebaut": "f2b3789266f6da9a6b4df4d9b961b16ed90b1dfb",
    "fp:https://loeligerstrub.ch/projekte-in-planung": "0c91bcb276ef4b5fd91f42aedb1ad516099cbcd0",
    "fp:https://loeligerstrub.ch/wettbewerbe-studien": "5ef42038d0b57778501c9a014f5f642ab13a2d28",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:30+00:00",
-   "last_ok": "2026-12-17T18:59:30+00:00"
+   "last_run": "2026-12-17T21:52:08+00:00",
+   "last_ok": "2026-12-17T21:52:08+00:00"
   },
   "summacumfemmer": {
    "seen": {
@@ -6415,13 +6415,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:41+00:00",
+   "feed_checked": "2026-12-17T21:52:06+00:00",
    "feed_url": "https://summacumfemmer.com/feed/",
    "fp:https://www.summacumfemmer.com/": "f479ccb18e1d9e491385995135848a5a88724f8a",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:29+00:00",
-   "last_ok": "2026-12-17T18:59:29+00:00"
+   "last_run": "2026-12-17T21:52:06+00:00",
+   "last_ok": "2026-12-17T21:52:06+00:00"
   },
   "caruso-st-john": {
    "seen": {
@@ -6902,28 +6902,28 @@
      "img": "https://carusostjohn.com/media/images/projects/st-jakob-stiftung/XrE07oQcUm8-_1280x1280.jpg"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:42+00:00",
+   "feed_checked": "2026-12-17T21:52:06+00:00",
    "feed_url": null,
    "fp:https://carusostjohn.com/news": "b561f032c2327e55e9801b026f5a73625cb4de05",
    "fp:https://carusostjohn.com/projects": "f79f38079a462d5f855f1ba6d9077a4a86469a4e",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:30+00:00",
-   "last_ok": "2026-12-17T18:59:30+00:00"
+   "last_run": "2026-12-17T21:52:10+00:00",
+   "last_ok": "2026-12-17T21:52:10+00:00"
   },
   "miroslav-sik": {
    "seen": {},
    "projects": [],
    "errors": [],
-   "last_run": "2026-12-17T18:59:29+00:00",
-   "last_ok": "2026-12-17T18:59:29+00:00"
+   "last_run": "2026-12-17T21:52:06+00:00",
+   "last_ok": "2026-12-17T21:52:06+00:00"
   },
   "peter-maerkli": {
    "seen": {},
    "projects": [],
    "errors": [],
-   "last_run": "2026-12-17T18:59:29+00:00",
-   "last_ok": "2026-12-17T18:59:29+00:00"
+   "last_run": "2026-12-17T21:52:06+00:00",
+   "last_ok": "2026-12-17T21:52:06+00:00"
   },
   "vecsey-schmidt": {
    "seen": {
@@ -6966,13 +6966,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:42+00:00",
+   "feed_checked": "2026-12-17T21:52:07+00:00",
    "feed_url": null,
    "fp:https://vsarch.ch/projects": "5ea0218f7acd8e51aa7bdf6844d64030ed0dcb4c",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:30+00:00",
-   "last_ok": "2026-12-17T18:59:30+00:00"
+   "last_run": "2026-12-17T21:52:10+00:00",
+   "last_ok": "2026-12-17T21:52:10+00:00"
   },
   "veldwerk": {
    "seen": {
@@ -7031,13 +7031,13 @@
      "img": "https://freight.cargo.site/t/original/i/09a797a6ea67a50a96c7503234ecce1a46ae4a7d135b0b25ca5f6e8bfd2a2f05/Madeleine-Mans--Post-Past-Present--2020--66.jpg"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:42+00:00",
+   "feed_checked": "2026-12-17T21:52:08+00:00",
    "feed_url": "https://veldwerk.cargo.site/rss",
    "fp:https://veldwerk.cargo.site/": "0e16da342f9367789a4d9d799e785a175d16a083",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:30+00:00",
-   "last_ok": "2026-12-17T18:59:30+00:00"
+   "last_run": "2026-12-17T21:52:09+00:00",
+   "last_ok": "2026-12-17T21:52:09+00:00"
   },
   "onsitestudio": {
    "seen": {
@@ -7188,13 +7188,13 @@
      "img": "https://admin.onsitestudio.it/wp-content/uploads/2024/05/SF_DSCF7429_-1600x1200.jpg"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:44+00:00",
+   "feed_checked": "2026-12-17T21:52:09+00:00",
    "feed_url": null,
    "fp:https://onsitestudio.it/projects": "a1b30dde625eedc8ce1e5804e1500efdb4eae058",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:31+00:00",
-   "last_ok": "2026-12-17T18:59:31+00:00"
+   "last_run": "2026-12-17T21:52:13+00:00",
+   "last_ok": "2026-12-17T21:52:13+00:00"
   },
   "continentale": {
    "seen": {
@@ -7291,13 +7291,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:46+00:00",
+   "feed_checked": "2026-12-17T21:52:10+00:00",
    "feed_url": null,
    "fp:https://continentale.ch/archive": "24005e297bf16db7e9f3b84b7888475b88a00fdb",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:32+00:00",
-   "last_ok": "2026-12-17T18:59:32+00:00"
+   "last_run": "2026-12-17T21:52:18+00:00",
+   "last_ok": "2026-12-17T21:52:18+00:00"
   },
   "barozzi-veiga": {
    "seen": {
@@ -7679,14 +7679,14 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:46+00:00",
+   "feed_checked": "2026-12-17T21:52:10+00:00",
    "feed_url": null,
    "fp:https://barozziveiga.com/news": "045347d9d34ae19a70608410408a2f65192801e5",
    "fp:https://barozziveiga.com/projects": "a12cfb19043cdc665c6f7defde68e6ffad794975",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:32+00:00",
-   "last_ok": "2026-12-17T18:59:32+00:00"
+   "last_run": "2026-12-17T21:52:13+00:00",
+   "last_ok": "2026-12-17T21:52:13+00:00"
   },
   "abraha-achermann": {
    "seen": {
@@ -7717,13 +7717,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:45+00:00",
+   "feed_checked": "2026-12-17T21:52:10+00:00",
    "feed_url": null,
    "fp:https://www.abrahachermann.com/info/news": "35ea1129edb4ee514716655eb24e2bec8000d2bf",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:31+00:00",
-   "last_ok": "2026-12-17T18:59:31+00:00"
+   "last_run": "2026-12-17T21:52:13+00:00",
+   "last_ok": "2026-12-17T21:52:13+00:00"
   },
   "v": {
    "seen": {
@@ -7814,13 +7814,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:45+00:00",
+   "feed_checked": "2026-12-17T21:52:10+00:00",
    "feed_url": null,
    "fp:https://www.vplus.org/": "763ed673ee3265f5a1094f9a5cadf5c0b2564420",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:31+00:00",
-   "last_ok": "2026-12-17T18:59:31+00:00"
+   "last_run": "2026-12-17T21:52:13+00:00",
+   "last_ok": "2026-12-17T21:52:13+00:00"
   },
   "awwscz": {
    "seen": {
@@ -7978,13 +7978,13 @@
      "img": "https://www.awwscz.de/content/fmp/fmp_01_s.jpg"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:46+00:00",
+   "feed_checked": "2026-12-17T21:52:10+00:00",
    "feed_url": null,
    "fp:https://www.awwscz.de/projects.html": "6caab8f850d873828c4579843c0a4ac9b137003b",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:31+00:00",
-   "last_ok": "2026-12-17T18:59:31+00:00"
+   "last_run": "2026-12-17T21:52:13+00:00",
+   "last_ok": "2026-12-17T21:52:13+00:00"
   },
   "assemble": {
    "seen": {
@@ -8398,13 +8398,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:47+00:00",
+   "feed_checked": "2026-12-17T21:52:13+00:00",
    "feed_url": null,
    "fp:https://assemblestudio.co.uk/projects": "be72d6a17e715a39f0bc8bcdf68e0a7b5a492326",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:31+00:00",
-   "last_ok": "2026-12-17T18:59:31+00:00"
+   "last_run": "2026-12-17T21:52:16+00:00",
+   "last_ok": "2026-12-17T21:52:16+00:00"
   },
   "huetten-palaeste": {
    "seen": {
@@ -8745,25 +8745,25 @@
      "img": "https://www.huettenundpalaeste.de/wp-content/uploads/2017/03/07_ZKM_Parlament-675x450.jpg"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:50+00:00",
+   "feed_checked": "2026-12-17T21:52:17+00:00",
    "feed_url": "https://www.huettenundpalaeste.de/feed/",
    "fp:https://www.huettenundpalaeste.de/news": "828a268d10580417bf7ab2ed46afae25ebb767a0",
    "fp:https://www.huettenundpalaeste.de/work": "6a90b9347c818d7e5f68372874aa89ee32ccc459",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:36+00:00",
-   "last_ok": "2026-12-17T18:59:36+00:00"
+   "last_run": "2026-12-17T21:52:19+00:00",
+   "last_ok": "2026-12-17T21:52:19+00:00"
   },
   "kim-nalleweg": {
    "seen": {},
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:49+00:00",
+   "feed_checked": "2026-12-17T21:52:13+00:00",
    "feed_url": null,
    "fp:https://www.kimnalleweg.com/": "6613b6de8324a77dad100eb0b5da85de4fd8ed42",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-17T18:59:32+00:00",
-   "last_ok": "2026-12-17T18:59:32+00:00"
+   "last_run": "2026-12-17T21:52:16+00:00",
+   "last_ok": "2026-12-17T21:52:16+00:00"
   },
   "tim-peeters": {
    "seen": {
@@ -9135,14 +9135,14 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:50+00:00",
+   "feed_checked": "2026-12-17T21:52:14+00:00",
    "feed_url": null,
    "fp:https://timpeeters.eu/news": "0849fa9eb9053e4c16313abdc1d314a6e8a12d84",
    "fp:https://timpeeters.eu/tag/selected": "202909b2ec2709db9f3f5c15efa3ac5cf627e045",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:35+00:00",
-   "last_ok": "2026-12-17T18:59:35+00:00"
+   "last_run": "2026-12-17T21:52:23+00:00",
+   "last_ok": "2026-12-17T21:52:23+00:00"
   },
   "rapin-saiz": {
    "seen": {
@@ -9179,13 +9179,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:51+00:00",
+   "feed_checked": "2026-12-17T21:52:14+00:00",
    "feed_url": null,
    "fp:https://www.rapinsaiz.ch/": "dc022d7b6e3e9bb1d012c5b4e3d74551f5b6fcbc",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:32+00:00",
-   "last_ok": "2026-12-17T18:59:32+00:00"
+   "last_run": "2026-12-17T21:52:22+00:00",
+   "last_ok": "2026-12-17T21:52:22+00:00"
   },
   "bovenbouw": {
    "seen": {
@@ -9497,14 +9497,14 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:51+00:00",
+   "feed_checked": "2026-12-17T21:52:16+00:00",
    "feed_url": "https://bovenbouw.be/feed/",
    "fp:https://bovenbouw.be/news": "50123f67eea85287db547105750b649aadf2dedb",
    "fp:https://bovenbouw.be/projects": "eb05e06aa3dd578b24406b170414200dd90c3248",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:34+00:00",
-   "last_ok": "2026-12-17T18:59:34+00:00"
+   "last_run": "2026-12-17T21:52:20+00:00",
+   "last_ok": "2026-12-17T21:52:20+00:00"
   },
   "jo-taillieu": {
    "seen": {
@@ -9907,13 +9907,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:53+00:00",
+   "feed_checked": "2026-12-17T21:52:17+00:00",
    "feed_url": "https://jotaillieu.com/feed/",
    "fp:https://www.jotaillieu.com/": "31210ee68c2e11910d05905139e5b60799c8e31f",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:34+00:00",
-   "last_ok": "2026-12-17T18:59:34+00:00"
+   "last_run": "2026-12-17T21:52:20+00:00",
+   "last_ok": "2026-12-17T21:52:20+00:00"
   },
   "septembre": {
    "seen": {
@@ -9984,13 +9984,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:52+00:00",
+   "feed_checked": "2026-12-17T21:52:16+00:00",
    "feed_url": "https://septembrearchitecture.com/rss",
    "fp:https://septembrearchitecture.com/Projects": "266f7be9425704a2fa4dd24699f02c0828f13b6a",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:33+00:00",
-   "last_ok": "2026-12-17T18:59:33+00:00"
+   "last_run": "2026-12-17T21:52:16+00:00",
+   "last_ok": "2026-12-17T21:52:16+00:00"
   },
   "ouest": {
    "seen": {
@@ -10423,13 +10423,13 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:55+00:00",
+   "feed_checked": "2026-12-17T21:52:20+00:00",
    "feed_url": null,
    "fp:https://www.ouest.be/": "0644b073cb6ea1b44968339c56efdc09367dd8fa",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:38+00:00",
-   "last_ok": "2026-12-17T18:59:38+00:00"
+   "last_run": "2026-12-17T21:52:24+00:00",
+   "last_ok": "2026-12-17T21:52:24+00:00"
   },
   "rwpa": {
    "seen": {
@@ -10666,13 +10666,13 @@
      "img": "https://www.rwpa.ch/customer/files/368/N°050_28-16_01-1.webp"
     }
    ],
-   "feed_checked": "2026-12-10T19:46:54+00:00",
+   "feed_checked": "2026-12-17T21:52:17+00:00",
    "feed_url": null,
    "fp:https://www.rwpa.ch/": "f0c013e33bcfd5689bbfe33babd5c213833160cb",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:33+00:00",
-   "last_ok": "2026-12-17T18:59:33+00:00"
+   "last_run": "2026-12-17T21:52:21+00:00",
+   "last_ok": "2026-12-17T21:52:21+00:00"
   },
   "adrian-streich": {
    "seen": {
@@ -10937,31 +10937,31 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:54+00:00",
+   "feed_checked": "2026-12-17T21:52:19+00:00",
    "feed_url": null,
    "fp:https://www.adrianstreich.ch/werkliste": "2670e8e04a92f350c1321b73a4e6b6d8458df46a",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:34+00:00",
-   "last_ok": "2026-12-17T18:59:34+00:00"
+   "last_run": "2026-12-17T21:52:24+00:00",
+   "last_ok": "2026-12-17T21:52:24+00:00"
   },
   "werck": {
    "seen": {},
    "projects": [],
    "errors": [],
-   "last_run": "2026-12-17T18:59:33+00:00",
-   "last_ok": "2026-12-17T18:59:33+00:00"
+   "last_run": "2026-12-17T21:52:19+00:00",
+   "last_ok": "2026-12-17T21:52:19+00:00"
   },
   "atelier-nu": {
    "seen": {},
    "projects": [],
-   "feed_checked": "2026-12-10T19:46:53+00:00",
+   "feed_checked": "2026-12-17T21:52:20+00:00",
    "feed_url": null,
    "fp:https://www.atelier-nu.ch/": "de661841aa9879ad78037c8ee9be65a5de248972",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-17T18:59:34+00:00",
-   "last_ok": "2026-12-17T18:59:34+00:00"
+   "last_run": "2026-12-17T21:52:20+00:00",
+   "last_ok": "2026-12-17T21:52:20+00:00"
   },
   "studiolo": {
    "seen": {
@@ -11100,16 +11100,27 @@
      "img": null
     }
    ],
-   "feed_checked": "2026-12-10T19:46:54+00:00",
+   "feed_checked": "2026-12-17T21:52:20+00:00",
    "feed_url": null,
    "fp:https://studiolo.land/": "9ac01248836be0ec9ce6b587f1f15267e9a9bc29",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-17T18:59:34+00:00",
-   "last_ok": "2026-12-17T18:59:34+00:00"
+   "last_run": "2026-12-17T21:52:21+00:00",
+   "last_ok": "2026-12-17T21:52:21+00:00"
   }
  },
  "items": [
+  {
+   "id": "d7e98817a2be",
+   "source": "bel-sozietaet-fuer-architektur",
+   "kind": "update",
+   "title": "Website wurde aktualisiert",
+   "url": "https://bel.cx/projects/",
+   "img": null,
+   "summary": "Projects by BeL Sozietät für Architektur, Cologne: housing, conversion, culture, landscape and urbanism – built work, competitions and ongoing projects.",
+   "date": "2026-12-17T21:52:03+00:00",
+   "found": "2026-12-17T21:52:24+00:00"
+  },
   {
    "id": "1ef4353bacfe",
    "source": "bel-sozietaet-fuer-architektur",
@@ -15181,5 +15192,5 @@
    "found": "2026-12-03T19:26:49+00:00"
   }
  ],
- "updated": "2026-12-17T18:59:53+00:00"
+ "updated": "2026-12-17T21:52:24+00:00"
 }
