@@ -619,8 +619,8 @@
    "fp:https://www.hildundk.de/archiv": "1489dcfd2645c2b94b4d5860b295788727febc51",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:26+00:00",
-   "last_ok": "2026-12-21T10:14:26+00:00"
+   "last_run": "2026-12-21T13:20:23+00:00",
+   "last_ok": "2026-12-21T13:20:23+00:00"
   },
   "baumschlager-eberle": {
    "seen": {
@@ -1021,8 +1021,8 @@
    "fp:https://baumschlager-eberle.com/werk/projekte": "f1d28a9f270f866c6fbbbfa225161767b393c60d",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:23+00:00",
-   "last_ok": "2026-12-21T10:14:23+00:00"
+   "last_run": "2026-12-21T13:20:20+00:00",
+   "last_ok": "2026-12-21T13:20:20+00:00"
   },
   "emi-architekt-innen": {
    "seen": {
@@ -1465,8 +1465,8 @@
    "fp:https://www.emi-architekten.ch/projekte": "0663e5bcb4f67787912c66578db9c79a2d5858a4",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:26+00:00",
-   "last_ok": "2026-12-21T10:14:26+00:00"
+   "last_run": "2026-12-21T13:20:20+00:00",
+   "last_ok": "2026-12-21T13:20:20+00:00"
   },
   "lacol": {
    "seen": {
@@ -1662,8 +1662,8 @@
    "fp:https://lacol.coop/projectes": "8c3f14a6ab28c0868fbd3034e2b4fbfe9393dbb8",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:24+00:00",
-   "last_ok": "2026-12-21T10:14:24+00:00"
+   "last_run": "2026-12-21T13:20:20+00:00",
+   "last_ok": "2026-12-21T13:20:20+00:00"
   },
   "barkow-leibinger": {
    "seen": {},
@@ -1673,8 +1673,8 @@
    "fp:https://barkowleibinger.com/en/projects": "5037bc54702c4f6b0fd8aa5fc75e18aecc86a073",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-21T10:14:23+00:00",
-   "last_ok": "2026-12-21T10:14:23+00:00"
+   "last_run": "2026-12-21T13:20:20+00:00",
+   "last_ok": "2026-12-21T13:20:20+00:00"
   },
   "schmid-schaerer": {
    "seen": {
@@ -2067,8 +2067,8 @@
    "fp:https://www.schmidschaerer.ch/arbeiten": "c63142abb7998b819ccf4a120d942eda12b73470",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:26+00:00",
-   "last_ok": "2026-12-21T10:14:26+00:00"
+   "last_run": "2026-12-21T13:20:23+00:00",
+   "last_ok": "2026-12-21T13:20:23+00:00"
   },
   "studio-lauka": {
    "seen": {},
@@ -2078,8 +2078,8 @@
    "fp:https://lauka.co/": "ab2b5d64dd850f915059009eac83a5d6cabe8a31",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-21T10:14:22+00:00",
-   "last_ok": "2026-12-21T10:14:22+00:00"
+   "last_run": "2026-12-21T13:20:19+00:00",
+   "last_ok": "2026-12-21T13:20:19+00:00"
   },
   "von-m": {
    "seen": {
@@ -2492,8 +2492,8 @@
    "fp:https://vonm.de/aktuell": "1f2dd1ef16e8b6331e6dde3724c45eeef85f34f0",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:26+00:00",
-   "last_ok": "2026-12-21T10:14:26+00:00"
+   "last_run": "2026-12-21T13:20:22+00:00",
+   "last_ok": "2026-12-21T13:20:22+00:00"
   },
   "luis-barragan": {
    "seen": {},
@@ -2502,8 +2502,10 @@
    "feed_url": null,
    "fp:https://www.barragan-foundation.org/foundation/activities": "e828eea8644ed196e051d67a85884cbf1043c1fd",
    "mode": "page",
-   "errors": [],
-   "last_run": "2026-12-21T10:14:24+00:00",
+   "errors": [
+    "/foundation/activities: RemoteDisconnected"
+   ],
+   "last_run": "2026-12-21T13:20:22+00:00",
    "last_ok": "2026-12-21T10:14:24+00:00"
   },
   "ppag": {
@@ -2809,8 +2811,11 @@
    "feed_url": "https://www.ppag.at/de/feed/",
    "fp:https://www.ppag.at/newsroll": "ff0687ece90152ed2123a494149cbf5d81bcdab5",
    "mode": "links",
-   "errors": [],
-   "last_run": "2026-12-21T10:14:26+00:00",
+   "errors": [
+    "Feed: HTTPError",
+    "/newsroll/: HTTPError"
+   ],
+   "last_run": "2026-12-21T13:20:21+00:00",
    "last_ok": "2026-12-21T10:14:26+00:00"
   },
   "bel-sozietaet-fuer-architektur": {
@@ -2820,11 +2825,11 @@
    "projects": [],
    "feed_checked": "2026-12-17T21:51:53+00:00",
    "feed_url": null,
-   "fp:https://bel.cx/projects": "e0eb7f200a9a20413b38935251594f3f8c7c83d7",
+   "fp:https://bel.cx/projects": "7cd23f07f54a01efd693c2946c1a96dfec9e7234",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-21T10:14:25+00:00",
-   "last_ok": "2026-12-21T10:14:25+00:00"
+   "last_run": "2026-12-21T13:20:21+00:00",
+   "last_ok": "2026-12-21T13:20:21+00:00"
   },
   "rustler-schriever": {
    "seen": {
@@ -2963,8 +2968,8 @@
    "fp:https://www.rustlerschriever.com/": "2fb95bffeb4abbc785d3c01044dabb2b27969ad4",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:25+00:00",
-   "last_ok": "2026-12-21T10:14:25+00:00"
+   "last_run": "2026-12-21T13:20:21+00:00",
+   "last_ok": "2026-12-21T13:20:21+00:00"
   },
   "brandlhuber": {
    "seen": {},
@@ -2974,7 +2979,7 @@
    "errors": [
     "/: URLError"
    ],
-   "last_run": "2026-12-21T10:14:24+00:00"
+   "last_run": "2026-12-21T13:20:20+00:00"
   },
   "dechelette-architecture": {
    "seen": {
@@ -3109,11 +3114,11 @@
    ],
    "feed_checked": "2026-12-17T21:51:54+00:00",
    "feed_url": null,
-   "fp:https://www.dechelette-architecture.com/": "0518af5d6c832de608b0ee7e0f22710f4329e3e2",
+   "fp:https://www.dechelette-architecture.com/": "a11b15e11a8fe10cd2f270ef3253c0c6ba9e3569",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:25+00:00",
-   "last_ok": "2026-12-21T10:14:25+00:00"
+   "last_run": "2026-12-21T13:20:21+00:00",
+   "last_ok": "2026-12-21T13:20:21+00:00"
   },
   "opus-architekten": {
    "seen": {},
@@ -3123,8 +3128,8 @@
    "fp:http://www.opus-architekten.de/start": "e9b5f36bef7e5685c9e48fca520dc675a0e616c2",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-21T10:14:25+00:00",
-   "last_ok": "2026-12-21T10:14:25+00:00"
+   "last_run": "2026-12-21T13:20:21+00:00",
+   "last_ok": "2026-12-21T13:20:21+00:00"
   },
   "max-dudler": {
    "seen": {
@@ -3246,8 +3251,8 @@
    "fp:https://www.maxdudler.de/en/projects": "7c0e78353a2e270796f4e5417bf84d2dcd1ecb6f",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:26+00:00",
-   "last_ok": "2026-12-21T10:14:26+00:00"
+   "last_run": "2026-12-21T13:20:22+00:00",
+   "last_ok": "2026-12-21T13:20:22+00:00"
   },
   "lacaton-vassal": {
    "seen": {
@@ -3806,8 +3811,8 @@
    "fp:https://www.lacatonvassal.com/": "59fed8439057e7f10570b697e0c03cf7bc6f9fb1",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:26+00:00",
-   "last_ok": "2026-12-21T10:14:26+00:00"
+   "last_run": "2026-12-21T13:20:22+00:00",
+   "last_ok": "2026-12-21T13:20:22+00:00"
   },
   "florian-nagler-architekten": {
    "seen": {
@@ -3873,15 +3878,15 @@
    "fp:https://www.nagler-architekten.de/": "989fb02a6c5594450d3f36fbffeb309a037968ec",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:27+00:00",
-   "last_ok": "2026-12-21T10:14:27+00:00"
+   "last_run": "2026-12-21T13:20:22+00:00",
+   "last_ok": "2026-12-21T13:20:22+00:00"
   },
   "moehring": {
    "seen": {},
    "projects": [],
    "errors": [],
-   "last_run": "2026-12-21T10:14:26+00:00",
-   "last_ok": "2026-12-21T10:14:26+00:00"
+   "last_run": "2026-12-21T13:20:21+00:00",
+   "last_ok": "2026-12-21T13:20:21+00:00"
   },
   "luetjens-padmanabhan": {
    "seen": {
@@ -4037,8 +4042,8 @@
    "fp:https://www.luetjens-padmanabhan.ch/": "a657227b9fb63ed536d49770a8238c096ec5e1ce",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:27+00:00",
-   "last_ok": "2026-12-21T10:14:27+00:00"
+   "last_run": "2026-12-21T13:20:22+00:00",
+   "last_ok": "2026-12-21T13:20:22+00:00"
   },
   "pool-architekten": {
    "seen": {
@@ -4761,8 +4766,8 @@
    "fp:https://www.poolarch.ch/": "4f62f41ea6276eff3c44556ba67c715616b201b3",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:27+00:00",
-   "last_ok": "2026-12-21T10:14:27+00:00"
+   "last_run": "2026-12-21T13:20:23+00:00",
+   "last_ok": "2026-12-21T13:20:23+00:00"
   },
   "buchner-bruendler": {
    "seen": {
@@ -5200,8 +5205,8 @@
    "fp:https://bbarc.ch/": "a1a8d74b38eb6b7fde2c653b874c3a5ec245d87a",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:29+00:00",
-   "last_ok": "2026-12-21T10:14:29+00:00"
+   "last_run": "2026-12-21T13:20:24+00:00",
+   "last_ok": "2026-12-21T13:20:24+00:00"
   },
   "thomas-k-keller-architekten": {
    "seen": {},
@@ -5211,8 +5216,8 @@
    "fp:https://www.thomas-k-keller.com/": "71664941aa0347719c9db331c624d8e5cdc0940d",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-21T10:14:27+00:00",
-   "last_ok": "2026-12-21T10:14:27+00:00"
+   "last_run": "2026-12-21T13:20:22+00:00",
+   "last_ok": "2026-12-21T13:20:22+00:00"
   },
   "jdviv": {
    "seen": {
@@ -5228,7 +5233,7 @@
    "errors": [
     "/projects/: HTTPError"
    ],
-   "last_run": "2026-12-21T10:14:27+00:00"
+   "last_run": "2026-12-21T13:20:23+00:00"
   },
   "john-hejduk": {
    "seen": {},
@@ -5236,8 +5241,8 @@
    "feed_checked": "2026-12-17T21:52:01+00:00",
    "feed_url": null,
    "errors": [],
-   "last_run": "2026-12-21T10:14:26+00:00",
-   "last_ok": "2026-12-21T10:14:26+00:00"
+   "last_run": "2026-12-21T13:20:22+00:00",
+   "last_ok": "2026-12-21T13:20:22+00:00"
   },
   "esch-sintzel": {
    "seen": {
@@ -5555,8 +5560,8 @@
    "fp:https://www.eschsintzel.ch/de/auswahl": "a2b1e80e3db6056f4cd89a350c9a837cf021638f",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:27+00:00",
-   "last_ok": "2026-12-21T10:14:27+00:00"
+   "last_run": "2026-12-21T13:20:24+00:00",
+   "last_ok": "2026-12-21T13:20:24+00:00"
   },
   "clauss-kahl-merz": {
    "seen": {
@@ -5580,8 +5585,8 @@
    "fp:https://ckma.ch/": "bbe23a30fee762ac28902dd896c13cfd170a78f0",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:27+00:00",
-   "last_ok": "2026-12-21T10:14:27+00:00"
+   "last_run": "2026-12-21T13:20:23+00:00",
+   "last_ok": "2026-12-21T13:20:23+00:00"
   },
   "rapp-rapp": {
    "seen": {},
@@ -5591,7 +5596,7 @@
    "errors": [
     "/: URLError"
    ],
-   "last_run": "2026-12-21T10:14:28+00:00"
+   "last_run": "2026-12-21T13:20:23+00:00"
   },
   "monadnock": {
    "seen": {
@@ -5613,8 +5618,8 @@
    "fp:https://monadnock.nl/recent": "981e7030b852961c4352c19ad1862a6828bee7d2",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-21T10:14:30+00:00",
-   "last_ok": "2026-12-21T10:14:30+00:00"
+   "last_run": "2026-12-21T13:20:27+00:00",
+   "last_ok": "2026-12-21T13:20:27+00:00"
   },
   "bergmeisterwolf": {
    "seen": {
@@ -5692,8 +5697,8 @@
    "fp:https://www.bergmeisterwolf.it/": "d3e6c29dbb62d4df692e28e2789f93dde18bba3c",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:29+00:00",
-   "last_ok": "2026-12-21T10:14:29+00:00"
+   "last_run": "2026-12-21T13:20:24+00:00",
+   "last_ok": "2026-12-21T13:20:24+00:00"
   },
   "wallimann-reichen": {
    "seen": {},
@@ -5703,7 +5708,7 @@
    "errors": [
     "/projekte/: HTTPError"
    ],
-   "last_run": "2026-12-21T10:14:28+00:00"
+   "last_run": "2026-12-21T13:20:24+00:00"
   },
   "svnm": {
    "seen": {
@@ -5908,8 +5913,8 @@
    "fp:https://svnm.eu/News": "6fefe93bb8a424d5ea868421984e7757743f77ca",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:28+00:00",
-   "last_ok": "2026-12-21T10:14:28+00:00"
+   "last_run": "2026-12-21T13:20:24+00:00",
+   "last_ok": "2026-12-21T13:20:24+00:00"
   },
   "loeliger-strub": {
    "seen": {
@@ -6344,8 +6349,8 @@
    "fp:https://loeligerstrub.ch/wettbewerbe-studien": "5ef42038d0b57778501c9a014f5f642ab13a2d28",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:29+00:00",
-   "last_ok": "2026-12-21T10:14:29+00:00"
+   "last_run": "2026-12-21T13:20:25+00:00",
+   "last_ok": "2026-12-21T13:20:25+00:00"
   },
   "summacumfemmer": {
    "seen": {
@@ -6418,8 +6423,8 @@
    "fp:https://www.summacumfemmer.com/": "f479ccb18e1d9e491385995135848a5a88724f8a",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:28+00:00",
-   "last_ok": "2026-12-21T10:14:28+00:00"
+   "last_run": "2026-12-21T13:20:24+00:00",
+   "last_ok": "2026-12-21T13:20:24+00:00"
   },
   "caruso-st-john": {
    "seen": {
@@ -6592,9 +6597,16 @@
     "https://carusostjohn.com/news/2026/06/29/office-building-stampfenbachstrasse": "2026-12-04T08:47:24+00:00",
     "https://carusostjohn.com/projects/office-building-stampfenbachstrasse": "2026-12-04T08:47:26+00:00",
     "https://carusostjohn.com/projects/office-building-escher-wyss-platz": "2026-12-04T08:47:28+00:00",
-    "https://carusostjohn.com/projects/programme/office-building": "2026-12-04T08:47:29+00:00"
+    "https://carusostjohn.com/projects/programme/office-building": "2026-12-04T08:47:29+00:00",
+    "https://carusostjohn.com/projects/haussmann-studiolo-bundner-kunstmuseum": "2026-12-21T13:20:25+00:00"
    },
    "projects": [
+    {
+     "url": "https://carusostjohn.com/projects/haussmann-studiolo-bundner-kunstmuseum",
+     "title": "Haussmann Studiolo Haussmann Studiolo Bündner Kunstmuseum Chur, Switzerland 2026",
+     "img": "https://carusostjohn.com/media/images/projects/haussmann-studiolo-bundner-kunstmuseum/oYwD9aQnRj2J_1280x1280.jpg",
+     "summary": "Haussmann Studiolo is an exhibition on the work of Trix and Robert Haussmann at the Bündner Kunstmuseum, co-curated by Adam Caruso and Stephan Kunz and designed by Caruso St John Architects."
+    },
     {
      "url": "https://carusostjohn.com/projects/programme/office-building",
      "title": "Office building",
@@ -6893,35 +6905,30 @@
      "url": "https://carusostjohn.com/projects/rudolfplatz-office-building-cologne",
      "title": "Office Building, Rudolfplatz Office Building, Rudolfplatz Cologne, Germany 2015–2022",
      "img": "https://carusostjohn.com/media/images/projects/rudolfplatz-office-building-cologne/i1f1VGbfKm-Q_1280x1280.jpg"
-    },
-    {
-     "url": "https://carusostjohn.com/projects/st-jakob-stiftung",
-     "title": "St Jakob Foundation St Jakob Foundation Zurich, Switzerland 2013–2018",
-     "img": "https://carusostjohn.com/media/images/projects/st-jakob-stiftung/XrE07oQcUm8-_1280x1280.jpg"
     }
    ],
    "feed_checked": "2026-12-17T21:52:06+00:00",
    "feed_url": null,
    "fp:https://carusostjohn.com/news": "b561f032c2327e55e9801b026f5a73625cb4de05",
-   "fp:https://carusostjohn.com/projects": "f79f38079a462d5f855f1ba6d9077a4a86469a4e",
+   "fp:https://carusostjohn.com/projects": "02b41c133c9141eb5cc419e56e1545704aa0abc0",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:30+00:00",
-   "last_ok": "2026-12-21T10:14:30+00:00"
+   "last_run": "2026-12-21T13:20:26+00:00",
+   "last_ok": "2026-12-21T13:20:26+00:00"
   },
   "miroslav-sik": {
    "seen": {},
    "projects": [],
    "errors": [],
-   "last_run": "2026-12-21T10:14:28+00:00",
-   "last_ok": "2026-12-21T10:14:28+00:00"
+   "last_run": "2026-12-21T13:20:24+00:00",
+   "last_ok": "2026-12-21T13:20:24+00:00"
   },
   "peter-maerkli": {
    "seen": {},
    "projects": [],
    "errors": [],
-   "last_run": "2026-12-21T10:14:28+00:00",
-   "last_ok": "2026-12-21T10:14:28+00:00"
+   "last_run": "2026-12-21T13:20:24+00:00",
+   "last_ok": "2026-12-21T13:20:24+00:00"
   },
   "vecsey-schmidt": {
    "seen": {
@@ -6969,8 +6976,8 @@
    "fp:https://vsarch.ch/projects": "5ea0218f7acd8e51aa7bdf6844d64030ed0dcb4c",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:29+00:00",
-   "last_ok": "2026-12-21T10:14:29+00:00"
+   "last_run": "2026-12-21T13:20:25+00:00",
+   "last_ok": "2026-12-21T13:20:25+00:00"
   },
   "veldwerk": {
    "seen": {
@@ -7034,8 +7041,8 @@
    "fp:https://veldwerk.cargo.site/": "0e16da342f9367789a4d9d799e785a175d16a083",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:29+00:00",
-   "last_ok": "2026-12-21T10:14:29+00:00"
+   "last_run": "2026-12-21T13:20:24+00:00",
+   "last_ok": "2026-12-21T13:20:24+00:00"
   },
   "onsitestudio": {
    "seen": {
@@ -7191,8 +7198,8 @@
    "fp:https://onsitestudio.it/projects": "a1b30dde625eedc8ce1e5804e1500efdb4eae058",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:30+00:00",
-   "last_ok": "2026-12-21T10:14:30+00:00"
+   "last_run": "2026-12-21T13:20:25+00:00",
+   "last_ok": "2026-12-21T13:20:25+00:00"
   },
   "continentale": {
    "seen": {
@@ -7294,8 +7301,8 @@
    "fp:https://continentale.ch/archive": "24005e297bf16db7e9f3b84b7888475b88a00fdb",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:31+00:00",
-   "last_ok": "2026-12-21T10:14:31+00:00"
+   "last_run": "2026-12-21T13:20:25+00:00",
+   "last_ok": "2026-12-21T13:20:25+00:00"
   },
   "barozzi-veiga": {
    "seen": {
@@ -7683,8 +7690,8 @@
    "fp:https://barozziveiga.com/projects": "a12cfb19043cdc665c6f7defde68e6ffad794975",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:31+00:00",
-   "last_ok": "2026-12-21T10:14:31+00:00"
+   "last_run": "2026-12-21T13:20:26+00:00",
+   "last_ok": "2026-12-21T13:20:26+00:00"
   },
   "abraha-achermann": {
    "seen": {
@@ -7720,8 +7727,8 @@
    "fp:https://www.abrahachermann.com/info/news": "35ea1129edb4ee514716655eb24e2bec8000d2bf",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:30+00:00",
-   "last_ok": "2026-12-21T10:14:30+00:00"
+   "last_run": "2026-12-21T13:20:25+00:00",
+   "last_ok": "2026-12-21T13:20:25+00:00"
   },
   "v": {
    "seen": {
@@ -7817,8 +7824,8 @@
    "fp:https://www.vplus.org/": "763ed673ee3265f5a1094f9a5cadf5c0b2564420",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:30+00:00",
-   "last_ok": "2026-12-21T10:14:30+00:00"
+   "last_run": "2026-12-21T13:20:25+00:00",
+   "last_ok": "2026-12-21T13:20:25+00:00"
   },
   "awwscz": {
    "seen": {
@@ -7981,8 +7988,8 @@
    "fp:https://www.awwscz.de/projects.html": "6caab8f850d873828c4579843c0a4ac9b137003b",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:30+00:00",
-   "last_ok": "2026-12-21T10:14:30+00:00"
+   "last_run": "2026-12-21T13:20:25+00:00",
+   "last_ok": "2026-12-21T13:20:25+00:00"
   },
   "assemble": {
    "seen": {
@@ -8401,8 +8408,8 @@
    "fp:https://assemblestudio.co.uk/projects": "db5524357431ad09dcba05d44f85103d1970d2b2",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:30+00:00",
-   "last_ok": "2026-12-21T10:14:30+00:00"
+   "last_run": "2026-12-21T13:20:25+00:00",
+   "last_ok": "2026-12-21T13:20:25+00:00"
   },
   "huetten-palaeste": {
    "seen": {
@@ -8749,8 +8756,8 @@
    "fp:https://www.huettenundpalaeste.de/work": "6a90b9347c818d7e5f68372874aa89ee32ccc459",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:36+00:00",
-   "last_ok": "2026-12-21T10:14:36+00:00"
+   "last_run": "2026-12-21T13:20:27+00:00",
+   "last_ok": "2026-12-21T13:20:27+00:00"
   },
   "kim-nalleweg": {
    "seen": {},
@@ -8760,8 +8767,8 @@
    "fp:https://www.kimnalleweg.com/": "6613b6de8324a77dad100eb0b5da85de4fd8ed42",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-21T10:14:30+00:00",
-   "last_ok": "2026-12-21T10:14:30+00:00"
+   "last_run": "2026-12-21T13:20:26+00:00",
+   "last_ok": "2026-12-21T13:20:26+00:00"
   },
   "tim-peeters": {
    "seen": {
@@ -9139,8 +9146,8 @@
    "fp:https://timpeeters.eu/tag/selected": "202909b2ec2709db9f3f5c15efa3ac5cf627e045",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:33+00:00",
-   "last_ok": "2026-12-21T10:14:33+00:00"
+   "last_run": "2026-12-21T13:20:29+00:00",
+   "last_ok": "2026-12-21T13:20:29+00:00"
   },
   "rapin-saiz": {
    "seen": {
@@ -9182,8 +9189,8 @@
    "fp:https://www.rapinsaiz.ch/": "dc022d7b6e3e9bb1d012c5b4e3d74551f5b6fcbc",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:31+00:00",
-   "last_ok": "2026-12-21T10:14:31+00:00"
+   "last_run": "2026-12-21T13:20:26+00:00",
+   "last_ok": "2026-12-21T13:20:26+00:00"
   },
   "bovenbouw": {
    "seen": {
@@ -9501,8 +9508,8 @@
    "fp:https://bovenbouw.be/projects": "eb05e06aa3dd578b24406b170414200dd90c3248",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:32+00:00",
-   "last_ok": "2026-12-21T10:14:32+00:00"
+   "last_run": "2026-12-21T13:20:28+00:00",
+   "last_ok": "2026-12-21T13:20:28+00:00"
   },
   "jo-taillieu": {
    "seen": {
@@ -9914,8 +9921,8 @@
    "fp:https://www.jotaillieu.com/": "504e8edf6aeadbbea8344d473eef7af1204b2190",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:33+00:00",
-   "last_ok": "2026-12-21T10:14:33+00:00"
+   "last_run": "2026-12-21T13:20:28+00:00",
+   "last_ok": "2026-12-21T13:20:28+00:00"
   },
   "septembre": {
    "seen": {
@@ -9991,8 +9998,8 @@
    "fp:https://septembrearchitecture.com/Projects": "266f7be9425704a2fa4dd24699f02c0828f13b6a",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:31+00:00",
-   "last_ok": "2026-12-21T10:14:31+00:00"
+   "last_run": "2026-12-21T13:20:26+00:00",
+   "last_ok": "2026-12-21T13:20:26+00:00"
   },
   "ouest": {
    "seen": {
@@ -10122,9 +10129,37 @@
     "https://ouest.be/projet/ulb-ba1": "2026-12-03T19:26:48+00:00",
     "https://ouest.be/projet/ulb-ba2": "2026-12-03T19:26:48+00:00",
     "https://ouest.be/projet/loci-master-01-2020": "2026-12-03T19:26:48+00:00",
-    "https://ouest.be/projet/a320": "2026-12-21T10:14:35+00:00"
+    "https://ouest.be/projet/a320": "2026-12-21T10:14:35+00:00",
+    "https://ouest.be/projet/la-libre": "2026-12-21T13:20:31+00:00",
+    "https://ouest.be/projet/quand-larchitecture-sengage": "2026-12-21T13:20:33+00:00",
+    "https://ouest.be/projet/urban-legend-in-latin-america": "2026-12-21T13:20:35+00:00",
+    "https://ouest.be/projet/faaadudp": "2026-12-21T13:20:37+00:00"
    },
    "projects": [
+    {
+     "url": "https://ouest.be/projet/faaadudp",
+     "title": "Workshop at FaAADudp Talleres de experimentación: Materia (S2)",
+     "img": "https://ouest.be/wp-content/uploads/2024/07/ouest.svg",
+     "summary": ""
+    },
+    {
+     "url": "https://ouest.be/projet/urban-legend-in-latin-america",
+     "title": "Urban Legend in Latin America",
+     "img": "https://ouest.be/wp-content/uploads/2024/07/ouest.svg",
+     "summary": ""
+    },
+    {
+     "url": "https://ouest.be/projet/quand-larchitecture-sengage",
+     "title": "Quand l'architecture s'engage Inventaires #5 '23-'26",
+     "img": "https://ouest.be/wp-content/uploads/2024/07/ouest.svg",
+     "summary": ""
+    },
+    {
+     "url": "https://ouest.be/projet/la-libre",
+     "title": "La Libre IMMO - Architecture & Patrimoine",
+     "img": "https://ouest.be/wp-content/uploads/2024/07/ouest.svg",
+     "summary": ""
+    },
     {
      "url": "https://ouest.be/projet/a320",
      "title": "A+320 Practice Under Pressure",
@@ -10405,35 +10440,15 @@
      "url": "https://ouest.be/projet/rog",
      "title": "Rogier Hip-Hop House Hip-hop school in a former synagogue",
      "img": null
-    },
-    {
-     "url": "https://ouest.be/projet/roc",
-     "title": "Rockerill",
-     "img": null
-    },
-    {
-     "url": "https://ouest.be/projet/man",
-     "title": "Pole culturel Manchester New cultural hub for Molenbeek connecting two industrial sites",
-     "img": null
-    },
-    {
-     "url": "https://ouest.be/projet/spa",
-     "title": "Square de l'accueil New sport and community center",
-     "img": null
-    },
-    {
-     "url": "https://ouest.be/projet/nmn",
-     "title": "Rethinking existing office space",
-     "img": null
     }
    ],
    "feed_checked": "2026-12-17T21:52:20+00:00",
    "feed_url": null,
-   "fp:https://www.ouest.be/": "c7b55b8d9cd468cae48bb505ec61548fad495b37",
+   "fp:https://www.ouest.be/": "cd2f89424fbe6a731dce8186ff262548410d0d69",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:37+00:00",
-   "last_ok": "2026-12-21T10:14:37+00:00"
+   "last_run": "2026-12-21T13:20:39+00:00",
+   "last_ok": "2026-12-21T13:20:39+00:00"
   },
   "rwpa": {
    "seen": {
@@ -10675,8 +10690,8 @@
    "fp:https://www.rwpa.ch/": "f0c013e33bcfd5689bbfe33babd5c213833160cb",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:32+00:00",
-   "last_ok": "2026-12-21T10:14:32+00:00"
+   "last_run": "2026-12-21T13:20:27+00:00",
+   "last_ok": "2026-12-21T13:20:27+00:00"
   },
   "adrian-streich": {
    "seen": {
@@ -10945,18 +10960,16 @@
    "feed_url": null,
    "fp:https://www.adrianstreich.ch/werkliste": "2670e8e04a92f350c1321b73a4e6b6d8458df46a",
    "mode": "links",
-   "errors": [
-    "/werkliste/: HTTPError"
-   ],
-   "last_run": "2026-12-21T10:14:40+00:00",
-   "last_ok": "2026-12-21T07:40:33+00:00"
+   "errors": [],
+   "last_run": "2026-12-21T13:20:29+00:00",
+   "last_ok": "2026-12-21T13:20:29+00:00"
   },
   "werck": {
    "seen": {},
    "projects": [],
    "errors": [],
-   "last_run": "2026-12-21T10:14:31+00:00",
-   "last_ok": "2026-12-21T10:14:31+00:00"
+   "last_run": "2026-12-21T13:20:27+00:00",
+   "last_ok": "2026-12-21T13:20:27+00:00"
   },
   "atelier-nu": {
    "seen": {},
@@ -10966,8 +10979,8 @@
    "fp:https://www.atelier-nu.ch/": "de661841aa9879ad78037c8ee9be65a5de248972",
    "mode": "page",
    "errors": [],
-   "last_run": "2026-12-21T10:14:31+00:00",
-   "last_ok": "2026-12-21T10:14:31+00:00"
+   "last_run": "2026-12-21T13:20:27+00:00",
+   "last_ok": "2026-12-21T13:20:27+00:00"
   },
   "studiolo": {
    "seen": {
@@ -11111,11 +11124,77 @@
    "fp:https://studiolo.land/": "9ac01248836be0ec9ce6b587f1f15267e9a9bc29",
    "mode": "links",
    "errors": [],
-   "last_run": "2026-12-21T10:14:32+00:00",
-   "last_ok": "2026-12-21T10:14:32+00:00"
+   "last_run": "2026-12-21T13:20:27+00:00",
+   "last_ok": "2026-12-21T13:20:27+00:00"
   }
  },
  "items": [
+  {
+   "id": "a744b1d26bc5",
+   "source": "ouest",
+   "kind": "neu",
+   "title": "Workshop at FaAADudp Talleres de experimentación: Materia (S2)",
+   "url": "https://ouest.be/projet/faaadudp",
+   "img": "https://ouest.be/wp-content/uploads/2024/07/ouest.svg",
+   "summary": "",
+   "date": "2026-12-21T13:20:39+00:00",
+   "found": "2026-12-21T13:20:39+00:00"
+  },
+  {
+   "id": "6bd866f2e411",
+   "source": "ouest",
+   "kind": "neu",
+   "title": "Urban Legend in Latin America",
+   "url": "https://ouest.be/projet/urban-legend-in-latin-america",
+   "img": "https://ouest.be/wp-content/uploads/2024/07/ouest.svg",
+   "summary": "",
+   "date": "2026-12-21T13:20:37+00:00",
+   "found": "2026-12-21T13:20:39+00:00"
+  },
+  {
+   "id": "fe9d8fc1e2f3",
+   "source": "ouest",
+   "kind": "neu",
+   "title": "Quand l'architecture s'engage Inventaires #5 '23-'26",
+   "url": "https://ouest.be/projet/quand-larchitecture-sengage",
+   "img": "https://ouest.be/wp-content/uploads/2024/07/ouest.svg",
+   "summary": "",
+   "date": "2026-12-21T13:20:35+00:00",
+   "found": "2026-12-21T13:20:39+00:00"
+  },
+  {
+   "id": "0184b0298e6f",
+   "source": "ouest",
+   "kind": "neu",
+   "title": "La Libre IMMO - Architecture & Patrimoine",
+   "url": "https://ouest.be/projet/la-libre",
+   "img": "https://ouest.be/wp-content/uploads/2024/07/ouest.svg",
+   "summary": "",
+   "date": "2026-12-21T13:20:33+00:00",
+   "found": "2026-12-21T13:20:39+00:00"
+  },
+  {
+   "id": "f76d1d87d9a5",
+   "source": "caruso-st-john",
+   "kind": "neu",
+   "title": "Haussmann Studiolo Haussmann Studiolo Bündner Kunstmuseum Chur, Switzerland 2026",
+   "url": "https://carusostjohn.com/projects/haussmann-studiolo-bundner-kunstmuseum",
+   "img": "https://carusostjohn.com/media/images/projects/haussmann-studiolo-bundner-kunstmuseum/oYwD9aQnRj2J_1280x1280.jpg",
+   "summary": "Haussmann Studiolo is an exhibition on the work of Trix and Robert Haussmann at the Bündner Kunstmuseum, co-curated by Adam Caruso and Stephan Kunz and designed by Caruso St John Architects.",
+   "date": "2026-12-21T13:20:26+00:00",
+   "found": "2026-12-21T13:20:39+00:00"
+  },
+  {
+   "id": "89d7600846a5",
+   "source": "bel-sozietaet-fuer-architektur",
+   "kind": "update",
+   "title": "Website wurde aktualisiert",
+   "url": "https://bel.cx/projects/",
+   "img": null,
+   "summary": "Projects by BeL Sozietät für Architektur, Cologne: housing, conversion, culture, landscape and urbanism – built work, competitions and ongoing projects.",
+   "date": "2026-12-21T13:20:21+00:00",
+   "found": "2026-12-21T13:20:39+00:00"
+  },
   {
    "id": "d3d1342caabc",
    "source": "ouest",
@@ -16045,5 +16124,5 @@
    "found": "2026-12-03T19:26:49+00:00"
   }
  ],
- "updated": "2026-12-21T10:14:40+00:00"
+ "updated": "2026-12-21T13:20:39+00:00"
 }
