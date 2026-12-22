@@ -1,5 +1,5 @@
-Kartei-Bericht 2026-12-22T02:28:00+00:00
-2421 Projekte in 37 Büros
+Kartei-Bericht 2026-12-22T08:31:13+00:00
+2441 Projekte in 37 Büros
 
 Büro                               gefunden geladen offen  Bild  Jahr   Ort Bauh.  Typ.  Fehler
 Hild und K                              306     298     0   92%   16%   31%    0%   60%  
@@ -11,7 +11,7 @@ Schmid Schärer                           80      74     0  100%   97%   34%   8
 studio lauka                              1       1     0  100%    0%    0%    0%  100%  
 VON M                                    23      23     0   96%    0%   35%    0%   61%  
 Luis Barragán                             0       0     0    0%    0%    0%    0%    0%  
-PPAG                                     40      37     0  100%  100%  100%   73%   95%  
+PPAG                                     17      47     0  100%  100%  100%   62%   96%  
 BeL Sozietät für Architektur              0       0     0    0%    0%    0%    0%    0%  
 Rustler Schriever                        21      19     0    0%    0%    0%    0%  100%  
 Brandlhuber+                              0       0     0    0%    0%    0%    0%    0%  /: URLError
@@ -34,7 +34,7 @@ Wallimann Reichen                         0       0     0    0%    0%    0%    0
 SVNM                                     32      32     0  100%   75%   88%   75%  100%  
 Loeliger Strub                          127     124     0  100%   25%   58%    1%   81%  
 SUMMACUMFEMMER                           10      10     0   60%    0%  100%    0%  100%  
-Caruso St John                          147     148     0   99%    0%   75%   72%   95%  
+Caruso St John                          148     149     0   99%    0%   75%   72%   95%  
 Vécsey Schmidt                            6       0     0    0%    0%    0%    0%    0%  
 Veldwerk                                 16      16     0  100%   81%  100%   81%   50%  
 Onsitestudio                             38      38     0  100%    0%  100%   97%   84%  
@@ -42,7 +42,7 @@ Continentale                             14      14     0  100%    0%   50%    0
 Barozzi Veiga                            74      68     0    0%    0%   46%    0%   75%  
 Abraha Achermann                          4       4     0  100%    0%    0%    0%  100%  
 V+                                       11      10     0  100%    0%  100%    0%  100%  
-AWWSCZ                                   22      22     0  100%    0%    0%    5%   64%  
+AWWSCZ                                    0      22     0  100%    0%    0%    5%   64%  /projects.html: URLError
 Assemble                                110     103     0    1%    0%    3%    1%   83%  
 Hütten & Paläste                         54      54     0  100%   22%   39%   96%   74%  
 Kim Nalleweg                              0       0     0    0%    0%    0%    0%    0%  
@@ -51,7 +51,7 @@ Rapin Saiz                                5       5     0  100%    0%   20%    0
 Bovenbouw                                49      49     0  100%   84%   86%   59%   90%  
 Jo Taillieu                              83       0     0    0%    0%    0%    0%    0%  
 Septembre                                 9       3     0   67%    0%    0%    0%  100%  
-OUEST                                   126     126     0   98%    0%  100%   35%   80%  
+OUEST                                   135     135     0   98%    0%  100%   33%   81%  
 RWPA                                     38      38     0  100%    0%    0%    0%   37%  
 Adrian Streich                           43      43     0  100%    0%   42%  100%  100%  
 Atelier NU                                1       0     0    0%    0%    0%    0%    0%  
