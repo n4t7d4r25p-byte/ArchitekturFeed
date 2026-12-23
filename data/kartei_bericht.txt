@@ -1,5 +1,5 @@
-Kartei-Bericht 2026-12-23T02:25:26+00:00
-2441 Projekte in 37 Büros
+Kartei-Bericht 2026-12-23T08:31:24+00:00
+2445 Projekte in 37 Büros
 
 Büro                               gefunden geladen offen  Bild  Jahr   Ort Bauh.  Typ.  Fehler
 Hild und K                              306     298     0   92%   16%   31%    0%   60%  
@@ -51,7 +51,7 @@ Rapin Saiz                                5       5     0  100%    0%   20%    0
 Bovenbouw                                49      49     0  100%   84%   86%   59%   90%  
 Jo Taillieu                              83       0     0    0%    0%    0%    0%    0%  
 Septembre                                 9       3     0   67%    0%    0%    0%  100%  
-OUEST                                   135     135     0   98%    0%  100%   33%   81%  
+OUEST                                   139     139     0   97%    0%  100%   33%   81%  
 RWPA                                     38      38     0  100%    0%    0%    0%   37%  
 Adrian Streich                           43      43     0  100%    0%   42%  100%  100%  
 Atelier NU                                1       0     0    0%    0%    0%    0%    0%  
