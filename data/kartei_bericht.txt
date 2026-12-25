@@ -1,4 +1,4 @@
-Kartei-Bericht 2026-12-25T02:26:32+00:00
+Kartei-Bericht 2026-12-25T08:29:37+00:00
 2445 Projekte in 37 Büros
 
 Büro                               gefunden geladen offen  Bild  Jahr   Ort Bauh.  Typ.  Fehler
@@ -50,7 +50,7 @@ Tim Peeters                              55       0     0    0%    0%    0%    0
 Rapin Saiz                                5       5     0  100%    0%   20%    0%   80%  
 Bovenbouw                                49      49     0  100%   84%   86%   59%   90%  
 Jo Taillieu                              83       0     0    0%    0%    0%    0%    0%  
-Septembre                                 9       3     0   67%    0%    0%    0%  100%  
+Septembre                                 0       3     0   67%    0%    0%    0%  100%  /Projects: HTTPError
 OUEST                                   139     139     0   97%    0%  100%   33%   81%  
 RWPA                                     38      38     0  100%    0%    0%    0%   37%  
 Adrian Streich                           43      43     0  100%    0%   42%  100%  100%  
